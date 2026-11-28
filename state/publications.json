@@ -641,9 +641,11 @@
       "editedAt": "2026-11-28T17:25:42.271Z"
     },
     "2026-11-28@21:00#pre30": {
+      "claimed": true,
+      "formatVersion": 5,
+      "recoveredAt": "2026-11-28T18:31:26.461Z",
       "messageId": 1388,
       "leadMinutes": 29,
-      "formatVersion": 5,
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\",\"Фастівський\"]}",
       "publishedAt": "2026-11-28T18:31:11.281Z"
     }
