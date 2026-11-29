@@ -128,13 +128,13 @@
       "publishedAt": "2026-11-28T21:31:07.957Z"
     },
     "2026-11-29/сьогодні/all": {
-      "hash": "4c251e9ea0214a055a1a3af01ecf9e8743afa802d2e92dac08825988b9bdcec1",
-      "messageId": 1405,
-      "revision": 6,
+      "hash": "9e19e1a71dcbeaf0621386d938233bc438133cc4e2cdce84518c419911160c96",
+      "messageId": 1407,
+      "revision": 7,
       "formatVersion": 7,
       "headingState": "updated",
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\",\"Фастівський\"]}",
-      "publishedAt": "2026-11-29T05:45:48.765Z"
+      "publishedAt": "2026-11-29T06:20:49.897Z"
     }
   },
   "events": {
@@ -1491,7 +1491,7 @@
       ],
       "5.2": [
         [
-          570,
+          540,
           900
         ],
         [
@@ -1826,6 +1826,11 @@
       "hash": "f5c120b1dc66fea7259f8805f8393506e02a07f59e38df2732d4497e61827db0",
       "combined": true,
       "updatedAt": "2026-11-29T05:45:49.881Z"
+    },
+    "2026-11-29@540": {
+      "messageId": 1408,
+      "hash": "756c1a702cd02dca7047330e20a7d70094d15230a0bd2322f13d1eb77f0b89e3",
+      "updatedAt": "2026-11-29T06:20:51.195Z"
     }
   },
   "announcements": {
@@ -2890,7 +2895,7 @@
       ],
       "5.2": [
         [
-          570,
+          540,
           900
         ],
         [
@@ -2958,18 +2963,18 @@
       "revision": 6
     },
     "2026-11-29": {
-      "hash": "67cf80457b6881a68b6aa5e60c5695f83f41b7455f700eb322a08033804fe5d7",
-      "revision": 6
+      "hash": "f8831be3bcc179ee319b6461f51c5ea8b0ba7ce7c332ee380e4db35d84dfe9d0",
+      "revision": 7
     }
   },
   "pinnedGraphic": {
     "messageId": 31,
     "date": "2026-11-29",
-    "hash": "90b2bb94cc3b855b550ff16601a6685231a44fa264f1f7eee90a5d93752c50d5",
+    "hash": "b7c33a32d3c33ec55392192501e769881257325ef22a92d146e66b4669104f00",
     "formatVersion": 1,
     "pinned": true,
     "publishedAt": "2026-10-16T22:38:16.079Z",
     "pinnedAt": "2026-10-16T22:38:16.257Z",
-    "editedAt": "2026-11-29T05:45:47.647Z"
+    "editedAt": "2026-11-29T06:20:48.597Z"
   }
 }
