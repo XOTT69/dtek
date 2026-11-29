@@ -662,6 +662,13 @@
       "publishedAt": "2026-11-29T20:31:09.588Z",
       "correctedHash": "0506d299e66265548868e9152f1fbbc9eca40d86a2711b68bf54306b93ca8d70",
       "editedAt": "2026-11-29T20:55:39.505Z"
+    },
+    "2026-11-30@00:00#pre30": {
+      "messageId": 1435,
+      "leadMinutes": 29,
+      "formatVersion": 5,
+      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\",\"Фастівський\"]}",
+      "publishedAt": "2026-11-29T21:31:06.888Z"
     }
   },
   "cleanedDuplicatePosts": [
