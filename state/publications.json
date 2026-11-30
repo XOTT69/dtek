@@ -610,6 +610,11 @@
       "formatVersion": 5,
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\",\"Фастівський\"]}",
       "publishedAt": "2026-11-30T17:31:18.216Z"
+    },
+    "2026-11-30@20:30#pre30": {
+      "claimed": true,
+      "formatVersion": 5,
+      "recoveredAt": "2026-11-30T18:05:48.970Z"
     }
   },
   "cleanedDuplicatePosts": [
