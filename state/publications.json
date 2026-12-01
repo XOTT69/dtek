@@ -133,8 +133,9 @@
       "revision": 8,
       "formatVersion": 7,
       "headingState": "updated",
-      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\",\"Фастівський\"]}",
-      "publishedAt": "2026-12-01T06:15:50.820Z"
+      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бориспільський\",\"Броварський\"]}",
+      "publishedAt": "2026-12-01T06:15:50.820Z",
+      "emergencyEditedAt": "2026-12-01T07:05:35.843Z"
     }
   },
   "events": {
@@ -1653,18 +1654,17 @@
       "kind": "екстрені",
       "scope": "districts",
       "districts": [
-        "Бучанський",
-        "Обухівський",
-        "Фастівський"
+        "Бориспільський",
+        "Броварський"
       ],
-      "sourceUrl": "https://t.me/dtek_ua/4905"
+      "sourceUrl": "https://t.me/dtek_ua/4913"
     },
-    "lastId": 4905,
-    "lastSignature": "28f84f1d0f0cae72de89a751ee3ab85ff79d3f4b03ad9e65cb6c7ec999ae639e",
-    "lastSourceUrl": "https://t.me/dtek_ua/4905",
-    "lastObservedAt": "2026-11-28T08:10:46.491Z",
-    "lastSourcePublishedAt": "2026-11-28T08:08:31.000Z",
-    "messageId": 1344,
+    "lastId": 4913,
+    "lastSignature": "063214383557971b12ab38b4a0f8a002bb3a473a6850cfc4e45cfadabe8f0850",
+    "lastSourceUrl": "https://t.me/dtek_ua/4913",
+    "lastObservedAt": "2026-12-01T07:05:35.843Z",
+    "lastSourcePublishedAt": "2026-12-01T07:05:10.000Z",
+    "messageId": 1492,
     "formatVersion": 2
   },
   "corrections": {
@@ -3200,11 +3200,11 @@
   "pinnedGraphic": {
     "messageId": 31,
     "date": "2026-12-01",
-    "hash": "049e0150e4078ba0805c12a563b78b6ee9b7ee5ecaa9a64683ce5550bf79b463",
+    "hash": "553fbc069d36117082b2f74970677caed1a2c4fdc243747ac03244bec8dd6550",
     "formatVersion": 1,
     "pinned": true,
     "publishedAt": "2026-10-16T22:38:16.079Z",
     "pinnedAt": "2026-10-16T22:38:16.257Z",
-    "editedAt": "2026-12-01T06:15:49.610Z"
+    "editedAt": "2026-12-01T07:05:42.203Z"
   }
 }
