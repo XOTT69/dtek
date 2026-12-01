@@ -606,6 +606,13 @@
       "formatVersion": 5,
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бориспільський\",\"Броварський\"]}",
       "publishedAt": "2026-12-01T10:31:10.160Z"
+    },
+    "2026-12-01@13:30#pre30": {
+      "messageId": 1498,
+      "leadMinutes": 29,
+      "formatVersion": 5,
+      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бориспільський\",\"Броварський\"]}",
+      "publishedAt": "2026-12-01T11:01:23.589Z"
     }
   },
   "cleanedDuplicatePosts": [
