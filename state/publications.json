@@ -690,6 +690,11 @@
       "formatVersion": 5,
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Вишгородський\",\"Фастівський\"]}",
       "publishedAt": "2026-12-02T17:31:09.633Z"
+    },
+    "2026-12-02@20:30#pre30": {
+      "claimed": true,
+      "formatVersion": 5,
+      "recoveredAt": "2026-12-02T18:05:42.680Z"
     }
   },
   "cleanedDuplicatePosts": [
