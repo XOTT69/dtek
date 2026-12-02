@@ -620,6 +620,13 @@
       "publishedAt": "2026-12-02T08:31:11.678Z",
       "correctedHash": "30876b77936ee7f8847f719d70e3a5fcd040c9e66e955007e6db3fe035bc1127",
       "editedAt": "2026-12-02T09:01:25.544Z"
+    },
+    "2026-12-02@12:30#pre30": {
+      "messageId": 1533,
+      "leadMinutes": 29,
+      "formatVersion": 5,
+      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Вишгородський\",\"Фастівський\"]}",
+      "publishedAt": "2026-12-02T10:01:42.703Z"
     }
   },
   "cleanedDuplicatePosts": [
