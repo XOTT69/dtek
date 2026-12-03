@@ -567,6 +567,13 @@
       "formatVersion": 5,
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Вишгородський\",\"Фастівський\"]}",
       "publishedAt": "2026-12-02T23:31:11.260Z"
+    },
+    "2026-12-03@03:00#pre30": {
+      "messageId": 1552,
+      "leadMinutes": 29,
+      "formatVersion": 5,
+      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Вишгородський\",\"Фастівський\"]}",
+      "publishedAt": "2026-12-03T00:31:06.464Z"
     }
   },
   "cleanedDuplicatePosts": [
