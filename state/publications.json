@@ -129,13 +129,13 @@
       "publishedAt": "2026-12-02T20:10:56.598Z"
     },
     "2026-12-03/сьогодні/all": {
-      "hash": "3954989d6d316b26de74e3d16f22f3bd6ff0b018e9e2a773d1c09c5c2fe3dffc",
-      "messageId": 1561,
-      "revision": 1,
+      "hash": "fb115ecd352ebc044cbe228ad8c74215d5762ea9ce563652d27adadd7f1d7ccc",
+      "messageId": 1563,
+      "revision": 2,
       "formatVersion": 7,
       "headingState": "updated",
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Вишгородський\",\"Фастівський\"]}",
-      "publishedAt": "2026-12-03T06:31:12.034Z"
+      "publishedAt": "2026-12-03T06:50:52.738Z"
     }
   },
   "events": {
@@ -635,12 +635,12 @@
     },
     "2026-12-03@09:00#pre30": {
       "messageId": 1562,
-      "leadMinutes": 29,
+      "leadMinutes": 10,
       "formatVersion": 6,
-      "combinedCorrectionHash": "748c2ddeb0f435fb50b7bf476c05bba1f82a01b21407af4351637c8c7ddde106",
-      "combinedBaseText": "⚠️ <b>Коригування графіка на 09:00</b>\n🔔 До планового часу: 29 хв\n📆 Четвер, 03.12.2026\n\n🟢 <b>За графіком вмикаємо світло:</b>\n🔋 Підгрупа 4.1\n\n🌑 <b>Залишаються без світла:</b>\n⚫️ Підгрупа 3.1\n⚫️ Підгрупа 3.2\n⚫️ Підгрупа 5.1\n⚫️ Підгрупа 5.2\n⚫️ Підгрупа 6.1\n⚫️ Підгрупа 6.2\n\n🔄 Змінено підгрупи: 4.1",
+      "combinedCorrectionHash": "93cc8447fb3fa4ad412eacf1a464d7974300622704911702f1ad0ff52a5659c1",
+      "combinedBaseText": "⚠️ <b>Коригування графіка на 09:00</b>\n🔔 До планового часу: 10 хв\n📆 Четвер, 03.12.2026\n\n🔄 Раніше заплановане перемикання на цей час скасовано або перенесено.\n\n🌑 <b>Залишаються без світла:</b>\n⚫️ Підгрупа 3.1\n⚫️ Підгрупа 3.2\n⚫️ Підгрупа 4.1\n⚫️ Підгрупа 5.1\n⚫️ Підгрупа 5.2\n⚫️ Підгрупа 6.1\n⚫️ Підгрупа 6.2\n\n🔄 Змінено підгрупи: 4.1",
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Вишгородський\",\"Фастівський\"]}",
-      "editedAt": "2026-12-03T06:31:14.868Z"
+      "editedAt": "2026-12-03T06:50:53.955Z"
     }
   },
   "cleanedDuplicatePosts": [
@@ -1687,7 +1687,7 @@
       "4.1": [
         [
           180,
-          540
+          600
         ],
         [
           810,
@@ -2006,9 +2006,9 @@
     },
     "2026-12-03@540": {
       "messageId": 1562,
-      "hash": "748c2ddeb0f435fb50b7bf476c05bba1f82a01b21407af4351637c8c7ddde106",
+      "hash": "93cc8447fb3fa4ad412eacf1a464d7974300622704911702f1ad0ff52a5659c1",
       "combined": true,
-      "updatedAt": "2026-12-03T06:31:14.868Z"
+      "updatedAt": "2026-12-03T06:50:53.955Z"
     }
   },
   "announcements": {
@@ -3164,7 +3164,7 @@
       "4.1": [
         [
           180,
-          540
+          600
         ],
         [
           810,
@@ -3269,18 +3269,18 @@
       "revision": 5
     },
     "2026-12-03": {
-      "hash": "dc01084eaf03173e400f179cb23d5ffac0405abab84f2489c071305815d40745",
-      "revision": 1
+      "hash": "a65bc06a1f388592e7eca4eace59ce4d44ddb834eacbf91e645f5714f0eb0d91",
+      "revision": 2
     }
   },
   "pinnedGraphic": {
     "messageId": 31,
     "date": "2026-12-03",
-    "hash": "6c637d4aebfd5cdaf379418300877030c904d33016d0743779071adb378c5ca2",
+    "hash": "01ea195253042ac7e892b24f575c2fcb161de4c80a7e20a5b7afc83aac33fc6a",
     "formatVersion": 1,
     "pinned": true,
     "publishedAt": "2026-10-16T22:38:16.079Z",
     "pinnedAt": "2026-10-16T22:38:16.257Z",
-    "editedAt": "2026-12-03T06:31:10.381Z"
+    "editedAt": "2026-12-03T06:50:50.948Z"
   }
 }
