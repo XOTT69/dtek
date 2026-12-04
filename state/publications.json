@@ -703,6 +703,13 @@
       "claimed": true,
       "formatVersion": 5,
       "recoveredAt": "2026-12-04T12:35:37.859Z"
+    },
+    "2026-12-04@15:30#pre30": {
+      "messageId": 1645,
+      "leadMinutes": 29,
+      "formatVersion": 5,
+      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бориспільський\",\"Броварський\",\"Бучанський\",\"Вишгородський\"]}",
+      "publishedAt": "2026-12-04T13:01:33.642Z"
     }
   },
   "cleanedDuplicatePosts": [
