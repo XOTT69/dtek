@@ -129,13 +129,13 @@
       "publishedAt": "2026-12-04T20:35:41.770Z"
     },
     "2026-12-05/сьогодні/all": {
-      "hash": "c7f1937d59f83df24c0b3a4acec0d39b375f7cc67fc940d10f5d03b201bf87e8",
-      "messageId": 1660,
-      "revision": 0,
+      "hash": "01701b70d30417bbf731558703558697cc26bebbbe2928b9c7b91a360096ce3d",
+      "messageId": 1663,
+      "revision": 1,
       "formatVersion": 7,
-      "headingState": "initial",
+      "headingState": "updated",
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бориспільський\",\"Броварський\",\"Бучанський\",\"Вишгородський\"]}",
-      "publishedAt": "2026-12-04T22:05:48.473Z"
+      "publishedAt": "2026-12-04T23:10:55.255Z"
     }
   },
   "events": {
@@ -621,14 +621,19 @@
       "leadMinutes": 29,
       "formatVersion": 5,
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бориспільський\",\"Броварський\",\"Бучанський\",\"Вишгородський\"]}",
-      "publishedAt": "2026-12-04T22:31:08.563Z"
+      "publishedAt": "2026-12-04T22:31:08.563Z",
+      "correctedHash": "60920e4699c09fcba081cda03b1640cc5e854579c074d6949ebe7ef090b2bff0",
+      "editedAt": "2026-12-04T23:10:55.429Z"
     },
     "2026-12-05@01:30#pre30": {
       "messageId": 1662,
-      "leadMinutes": 29,
-      "formatVersion": 5,
+      "leadMinutes": 20,
+      "formatVersion": 6,
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бориспільський\",\"Броварський\",\"Бучанський\",\"Вишгородський\"]}",
-      "publishedAt": "2026-12-04T23:01:26.976Z"
+      "publishedAt": "2026-12-04T23:01:26.976Z",
+      "combinedCorrectionHash": "211dd6bc5d9760e7c6495909d8641e005fa6793eb6a069f07d95326c4276154f",
+      "combinedBaseText": "⚠️ <b>Коригування графіка на 01:30</b>\n🔔 До планового часу: 20 хв\n📆 Субота, 05.12.2026\n\n🟢 <b>За графіком вмикаємо світло:</b>\n🔋 Підгрупа 4.1\n\n🌑 <b>Залишаються без світла:</b>\n⚫️ Підгрупа 5.2\n⚫️ Підгрупа 6.1\n\n🔄 Змінено підгрупи: 3.1, 3.2, 4.1, 5.1",
+      "editedAt": "2026-12-04T23:10:56.581Z"
     }
   },
   "cleanedDuplicatePosts": [
@@ -1675,7 +1680,7 @@
       "3.1": [
         [
           0,
-          90
+          60
         ],
         [
           480,
@@ -1689,7 +1694,7 @@
       "3.2": [
         [
           0,
-          90
+          60
         ],
         [
           480,
@@ -1703,7 +1708,7 @@
       "4.1": [
         [
           0,
-          120
+          90
         ],
         [
           510,
@@ -1726,7 +1731,7 @@
       ],
       "5.1": [
         [
-          90,
+          120,
           330
         ],
         [
@@ -2039,6 +2044,12 @@
       "messageId": 1652,
       "hash": "3ecb11f95e480d1bcfc8dbc73c88de79beeae81cd747ec5753b543c82bcf94ff",
       "updatedAt": "2026-12-04T16:35:44.315Z"
+    },
+    "2026-12-05@90": {
+      "messageId": 1662,
+      "hash": "211dd6bc5d9760e7c6495909d8641e005fa6793eb6a069f07d95326c4276154f",
+      "combined": true,
+      "updatedAt": "2026-12-04T23:10:56.581Z"
     }
   },
   "announcements": {
@@ -3194,7 +3205,7 @@
       "3.1": [
         [
           0,
-          90
+          60
         ],
         [
           480,
@@ -3208,7 +3219,7 @@
       "3.2": [
         [
           0,
-          90
+          60
         ],
         [
           480,
@@ -3222,7 +3233,7 @@
       "4.1": [
         [
           0,
-          120
+          90
         ],
         [
           510,
@@ -3245,7 +3256,7 @@
       ],
       "5.1": [
         [
-          90,
+          120,
           330
         ],
         [
@@ -3323,18 +3334,18 @@
       "revision": 19
     },
     "2026-12-05": {
-      "hash": "1ada7e33866600fc49f41c048c3d450cbd8077e98ba34cfc1cdfe871818b28e2",
-      "revision": 0
+      "hash": "b35740f3a067f35f5b364fcc51526492936498fb70879411fc62992b24073294",
+      "revision": 1
     }
   },
   "pinnedGraphic": {
     "messageId": 31,
     "date": "2026-12-05",
-    "hash": "60d4f3f67708b824c09fe445345c9bd1eeadd2b12b65ff3fa5183be55ff37461",
+    "hash": "f159fec8bb79f6c09a6370f22cfb0a15e1caedde0d18655421308b640598e92f",
     "formatVersion": 1,
     "pinned": true,
     "publishedAt": "2026-10-16T22:38:16.079Z",
     "pinnedAt": "2026-10-16T22:38:16.257Z",
-    "editedAt": "2026-12-04T22:05:47.107Z"
+    "editedAt": "2026-12-04T23:10:53.767Z"
   }
 }
