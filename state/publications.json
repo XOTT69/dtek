@@ -129,13 +129,13 @@
       "publishedAt": "2026-12-04T20:35:41.770Z"
     },
     "2026-12-05/сьогодні/all": {
-      "hash": "82febd1838b51df0771f765aa4c3b4179a86eb3264c9c1b3ae38fdb7beafd975",
-      "messageId": 1689,
-      "revision": 11,
+      "hash": "f4a3746420bae4832e44be27dfb07eab347a93d054931a98ae79bc08d8bd1ae5",
+      "messageId": 1690,
+      "revision": 12,
       "formatVersion": 7,
       "headingState": "updated",
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бориспільський\",\"Броварський\",\"Бучанський\",\"Вишгородський\"]}",
-      "publishedAt": "2026-12-05T13:10:51.766Z"
+      "publishedAt": "2026-12-05T14:05:42.307Z"
     }
   },
   "events": {
@@ -1831,7 +1831,7 @@
       "5.1": [
         [
           690,
-          1080
+          960
         ],
         [
           1320,
@@ -2188,6 +2188,11 @@
       "hash": "02a4980525cb2e6e94680a5f32580e086c3b7c08866679cd12b5b6232eef8480",
       "combined": true,
       "updatedAt": "2026-12-05T11:40:54.162Z"
+    },
+    "2026-12-05@960": {
+      "messageId": 1691,
+      "hash": "68be0f5550bcc61104f2a6bcd5a80ce7dad22f499f872f847749fe181d5fa5bc",
+      "updatedAt": "2026-12-05T14:05:43.427Z"
     }
   },
   "announcements": {
@@ -3399,7 +3404,7 @@
       "5.1": [
         [
           690,
-          1080
+          960
         ],
         [
           1320,
@@ -3472,18 +3477,18 @@
       "revision": 19
     },
     "2026-12-05": {
-      "hash": "b467fafb324ce1b2e8c0a474a8e8575d8337d019be9a0eb236c74bf2fed9e93b",
-      "revision": 11
+      "hash": "0b8d4ed4f99d101c9cc76d4a8828acd135a71faf56ac2bfda15d3fb7ce01d8a4",
+      "revision": 12
     }
   },
   "pinnedGraphic": {
     "messageId": 31,
     "date": "2026-12-05",
-    "hash": "ad97633318937b3eac04fdb9e92ae1fad4be08d15de777e9ae3d0eaf759d9326",
+    "hash": "c04bcf5da11fdbacb1e01747c96b419601501f86b11506b71b9325bd1b8cc540",
     "formatVersion": 1,
     "pinned": true,
     "publishedAt": "2026-10-16T22:38:16.079Z",
     "pinnedAt": "2026-10-16T22:38:16.257Z",
-    "editedAt": "2026-12-05T13:10:50.526Z"
+    "editedAt": "2026-12-05T14:05:41.152Z"
   }
 }
