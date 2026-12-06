@@ -623,6 +623,13 @@
       "formatVersion": 5,
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бориспільський\",\"Броварський\",\"Бучанський\",\"Вишгородський\"]}",
       "publishedAt": "2026-12-06T12:01:21.937Z"
+    },
+    "2026-12-06@15:00#pre30": {
+      "messageId": 1727,
+      "leadMinutes": 20,
+      "formatVersion": 5,
+      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бориспільський\",\"Броварський\",\"Бучанський\",\"Вишгородський\"]}",
+      "publishedAt": "2026-12-06T12:40:50.524Z"
     }
   },
   "cleanedDuplicatePosts": [
