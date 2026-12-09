@@ -128,13 +128,13 @@
       "publishedAt": "2026-12-08T21:51:01.309Z"
     },
     "2026-12-09/сьогодні/all": {
-      "hash": "2f73164347aa9b56404a025aeef24e0fad2118cfd80dc1dfcf2eca5ad218c3f2",
-      "messageId": 1881,
-      "revision": 10,
+      "hash": "ec5b6c4db801ff446f9ed84dfa777f1bae39a04abcdc4e2fa9f15992452276d1",
+      "messageId": 1883,
+      "revision": 11,
       "formatVersion": 7,
       "headingState": "updated",
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бориспільський\",\"Броварський\",\"Бучанський\",\"Вишгородський\"]}",
-      "publishedAt": "2026-12-09T16:20:53.724Z"
+      "publishedAt": "2026-12-09T16:31:12.850Z"
     }
   },
   "events": {
@@ -711,6 +711,13 @@
       "publishedAt": "2026-12-09T16:01:35.668Z",
       "correctedHash": "c9d4aa36f04ed6b9091dce5b830b4d15c974a95d57470b8c18a95da968d65c1d",
       "editedAt": "2026-12-09T16:20:53.872Z"
+    },
+    "2026-12-09@19:00#pre30": {
+      "messageId": 1885,
+      "leadMinutes": 29,
+      "formatVersion": 5,
+      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бориспільський\",\"Броварський\",\"Бучанський\",\"Вишгородський\"]}",
+      "publishedAt": "2026-12-09T16:31:16.839Z"
     }
   },
   "cleanedDuplicatePosts": [
@@ -1801,7 +1808,7 @@
         ],
         [
           990,
-          1260
+          1230
         ]
       ],
       "3.2": [
@@ -1811,7 +1818,7 @@
         ],
         [
           990,
-          1260
+          1230
         ]
       ],
       "4.1": [
@@ -1825,7 +1832,7 @@
         ],
         [
           1110,
-          1320
+          1260
         ]
       ],
       "4.2": [
@@ -1852,7 +1859,7 @@
           870
         ],
         [
-          1170,
+          1200,
           1440
         ]
       ],
@@ -2281,6 +2288,11 @@
       "messageId": 1882,
       "hash": "dbbdccaf631141cdfe6df3412b7c81151d59d75bc8a9421c998da647d5d25423",
       "updatedAt": "2026-12-09T16:20:55.445Z"
+    },
+    "2026-12-09@1170": {
+      "messageId": 1884,
+      "hash": "3abc5184f41af32e65f7d93943dd775a3343ac58a0e99f81ae2942a2562e6079",
+      "updatedAt": "2026-12-09T16:31:14.810Z"
     }
   },
   "announcements": {
@@ -3480,7 +3492,7 @@
         ],
         [
           990,
-          1260
+          1230
         ]
       ],
       "3.2": [
@@ -3490,7 +3502,7 @@
         ],
         [
           990,
-          1260
+          1230
         ]
       ],
       "4.1": [
@@ -3504,7 +3516,7 @@
         ],
         [
           1110,
-          1320
+          1260
         ]
       ],
       "4.2": [
@@ -3531,7 +3543,7 @@
           870
         ],
         [
-          1170,
+          1200,
           1440
         ]
       ],
@@ -3609,18 +3621,18 @@
       "revision": 17
     },
     "2026-12-09": {
-      "hash": "d1d995cc59a1e95eb1c00d7c4e1d03f2b2cb6ae973a49f8997bb6d185f07a5ae",
-      "revision": 10
+      "hash": "7737ec8c8ad7cf02e462e940fcfdb2281cacc877b7ebba847c35f0aed2ddc8eb",
+      "revision": 11
     }
   },
   "pinnedGraphic": {
     "messageId": 31,
     "date": "2026-12-09",
-    "hash": "bc70cbc9f75d733a70a3231c2bef8abbc68dbebdc1af224601a843a64dd302b2",
+    "hash": "18c4893b265bb78b3483d872c0fdb1beba6164ab5f3ea5e2ad64ac9bf22561ad",
     "formatVersion": 1,
     "pinned": true,
     "publishedAt": "2026-10-16T22:38:16.079Z",
     "pinnedAt": "2026-10-16T22:38:16.257Z",
-    "editedAt": "2026-12-09T16:20:51.507Z"
+    "editedAt": "2026-12-09T16:31:11.266Z"
   }
 }
