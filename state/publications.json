@@ -128,13 +128,13 @@
       "publishedAt": "2026-12-08T21:51:01.309Z"
     },
     "2026-12-09/сьогодні/all": {
-      "hash": "ffb1c7dac9da7112f4241e2d88f69defcb46d012868005c1147a76a1dc08c88e",
-      "messageId": 1863,
-      "revision": 6,
+      "hash": "6086956002a2deb158d055979037a05add2a1fa0aa0606532ef9125217fd194a",
+      "messageId": 1869,
+      "revision": 7,
       "formatVersion": 7,
       "headingState": "updated",
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бориспільський\",\"Броварський\",\"Бучанський\",\"Вишгородський\"]}",
-      "publishedAt": "2026-12-09T06:55:41.299Z"
+      "publishedAt": "2026-12-09T10:31:13.152Z"
     }
   },
   "events": {
@@ -660,6 +660,13 @@
       "formatVersion": 5,
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бориспільський\",\"Броварський\",\"Бучанський\",\"Вишгородський\"]}",
       "publishedAt": "2026-12-09T09:01:28.133Z"
+    },
+    "2026-12-09@13:00#pre30": {
+      "messageId": 1871,
+      "leadMinutes": 29,
+      "formatVersion": 5,
+      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бориспільський\",\"Броварський\",\"Бучанський\",\"Вишгородський\"]}",
+      "publishedAt": "2026-12-09T10:31:17.813Z"
     }
   },
   "cleanedDuplicatePosts": [
@@ -1722,11 +1729,7 @@
         ],
         [
           840,
-          1140
-        ],
-        [
-          1380,
-          1440
+          1260
         ]
       ],
       "2.2": [
@@ -1739,8 +1742,12 @@
           450
         ],
         [
-          840,
-          1260
+          720,
+          1140
+        ],
+        [
+          1380,
+          1440
         ]
       ],
       "3.1": [
@@ -2210,6 +2217,11 @@
       "messageId": 1864,
       "hash": "7eda3ca076078f7bc83630ecccd01c91d4365cbf038e3ca73a85bf633de9c55d",
       "updatedAt": "2026-12-09T06:55:43.081Z"
+    },
+    "2026-12-09@720": {
+      "messageId": 1870,
+      "hash": "760a54dcbfa0425623b8c50ef267b8bb528aed6367d7a6c48753d4ef6bd2886d",
+      "updatedAt": "2026-12-09T10:31:15.762Z"
     }
   },
   "announcements": {
@@ -3381,11 +3393,7 @@
         ],
         [
           840,
-          1140
-        ],
-        [
-          1380,
-          1440
+          1260
         ]
       ],
       "2.2": [
@@ -3398,8 +3406,12 @@
           450
         ],
         [
-          840,
-          1260
+          720,
+          1140
+        ],
+        [
+          1380,
+          1440
         ]
       ],
       "3.1": [
@@ -3538,8 +3550,8 @@
       "revision": 17
     },
     "2026-12-09": {
-      "hash": "672cd3e4e34c15f8b7810434e203b41edba6bc55105fa34b431f9ba408f182b8",
-      "revision": 6
+      "hash": "0834434a3860258f50636ed6c307ad0e13f5106989b2e625c1c0f6d207a055e0",
+      "revision": 7
     }
   },
   "pinnedGraphic": {
