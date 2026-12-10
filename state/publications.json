@@ -653,6 +653,11 @@
       "formatVersion": 5,
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бориспільський\",\"Броварський\",\"Бучанський\",\"Вишгородський\"]}",
       "publishedAt": "2026-12-10T18:01:29.283Z"
+    },
+    "2026-12-10@21:00#pre30": {
+      "claimed": true,
+      "formatVersion": 5,
+      "recoveredAt": "2026-12-10T18:35:39.468Z"
     }
   },
   "cleanedDuplicatePosts": [
