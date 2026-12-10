@@ -128,13 +128,13 @@
       "publishedAt": "2026-12-09T20:35:42.159Z"
     },
     "2026-12-10/сьогодні/all": {
-      "hash": "799661764db8e1f0ccb27a132f427325a65f9b5ad1c2cce1cbee3f799ce1ae1c",
-      "messageId": 1897,
-      "revision": 0,
+      "hash": "285221ff80d7fbbab0746843990b6ec2e6dbca1a966861dcab60d2d0d8903dee",
+      "messageId": 1898,
+      "revision": 1,
       "formatVersion": 7,
-      "headingState": "initial",
+      "headingState": "updated",
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бориспільський\",\"Броварський\",\"Бучанський\",\"Вишгородський\"]}",
-      "publishedAt": "2026-12-09T22:01:29.012Z"
+      "publishedAt": "2026-12-10T00:35:43.970Z"
     }
   },
   "events": {
@@ -1611,7 +1611,7 @@
       "2.2": [
         [
           0,
-          240
+          120
         ],
         [
           600,
@@ -1644,7 +1644,7 @@
       ],
       "4.1": [
         [
-          210,
+          360,
           450
         ],
         [
@@ -2081,6 +2081,11 @@
       "messageId": 1894,
       "hash": "694ea4ec392b4666660f2016eed1ed0b4a22cb1896e1e1e5e5a32e1648f1c628",
       "updatedAt": "2026-12-09T19:25:48.101Z"
+    },
+    "2026-12-10@210": {
+      "messageId": 1899,
+      "hash": "b4f6a0d59d96cf9442f40433020b0846f4ad584381d23fadb51da905a6cd086e",
+      "updatedAt": "2026-12-10T00:35:45.399Z"
     }
   },
   "announcements": {
@@ -3262,7 +3267,7 @@
       "2.2": [
         [
           0,
-          240
+          120
         ],
         [
           600,
@@ -3295,7 +3300,7 @@
       ],
       "4.1": [
         [
-          210,
+          360,
           450
         ],
         [
@@ -3385,18 +3390,18 @@
       "revision": 14
     },
     "2026-12-10": {
-      "hash": "6dee2f576e1a8f803a3de6f3e1d4e1250c23779c464e04f50ad854e8c48b2eea",
-      "revision": 0
+      "hash": "0f4f3375f71faf26ad818d976847051d26333b57226dbb0dd3bc1072a980084a",
+      "revision": 1
     }
   },
   "pinnedGraphic": {
     "messageId": 31,
     "date": "2026-12-10",
-    "hash": "e95d39e9357a958b87f265b321da33d278409b14aa9cd551e4b6781c8697bc77",
+    "hash": "fc27ee58f6548d28111e21aa87ccea90d01f5af86157efa09e01afdbe8685148",
     "formatVersion": 1,
     "pinned": true,
     "publishedAt": "2026-10-16T22:38:16.079Z",
     "pinnedAt": "2026-10-16T22:38:16.257Z",
-    "editedAt": "2026-12-09T22:01:26.392Z"
+    "editedAt": "2026-12-10T00:35:42.289Z"
   }
 }
