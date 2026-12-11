@@ -694,6 +694,11 @@
       "publishedAt": "2026-12-11T19:31:16.858Z",
       "correctedHash": "4dfd1206ef54b42ab56badacd9515bb9914e25e79156ca08690632f2242e993b",
       "editedAt": "2026-12-11T19:55:44.093Z"
+    },
+    "2026-12-11@22:30#pre30": {
+      "claimed": true,
+      "formatVersion": 5,
+      "recoveredAt": "2026-12-11T20:05:39.995Z"
     }
   },
   "cleanedDuplicatePosts": [
