@@ -486,6 +486,13 @@
       "publishedAt": "2026-12-10T22:01:21.904Z",
       "correctedHash": "b9d56cac53a83a8b7ccfd81740d671253ca6d6b19b3df3bfcdc608c9e9cd2c90",
       "editedAt": "2026-12-10T22:31:09.404Z"
+    },
+    "2026-12-11@04:00#pre30": {
+      "messageId": 1932,
+      "leadMinutes": 29,
+      "formatVersion": 5,
+      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бориспільський\",\"Броварський\",\"Бучанський\",\"Вишгородський\"]}",
+      "publishedAt": "2026-12-11T01:31:09.876Z"
     }
   },
   "cleanedDuplicatePosts": [
