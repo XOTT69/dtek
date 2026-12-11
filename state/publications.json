@@ -128,13 +128,13 @@
       "publishedAt": "2026-12-11T19:55:47.720Z"
     },
     "2026-12-12/сьогодні/all": {
-      "hash": "c45d8210d0982252dd7fb2e668b8bca7b4927dd62db84edc4ac2d37ae6cdfaa4",
-      "messageId": 1977,
-      "revision": 0,
+      "hash": "5d2e4821d504c1de9502b54a7f35b355b1a634a0cea9a82df5bdc91dec4bb108",
+      "messageId": 1980,
+      "revision": 1,
       "formatVersion": 7,
-      "headingState": "initial",
+      "headingState": "updated",
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бориспільський\",\"Броварський\",\"Бучанський\",\"Вишгородський\"]}",
-      "publishedAt": "2026-12-11T22:01:20.563Z"
+      "publishedAt": "2026-12-11T23:15:48.573Z"
     }
   },
   "events": {
@@ -513,14 +513,19 @@
       "leadMinutes": 29,
       "formatVersion": 5,
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бориспільський\",\"Броварський\",\"Бучанський\",\"Вишгородський\"]}",
-      "publishedAt": "2026-12-11T22:31:06.428Z"
+      "publishedAt": "2026-12-11T22:31:06.428Z",
+      "correctedHash": "53f5b75a74ecdf93e4742bd0345b5bac3450a42bd363c590702893be29881fec",
+      "editedAt": "2026-12-11T23:15:48.736Z"
     },
     "2026-12-12@01:30#pre30": {
       "messageId": 1979,
-      "leadMinutes": 29,
-      "formatVersion": 5,
+      "leadMinutes": 15,
+      "formatVersion": 6,
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бориспільський\",\"Броварський\",\"Бучанський\",\"Вишгородський\"]}",
-      "publishedAt": "2026-12-11T23:01:22.526Z"
+      "publishedAt": "2026-12-11T23:01:22.526Z",
+      "combinedCorrectionHash": "34b2d3636a63ad01764f7dfee5d31d0c519f62ee112e8af6d13176919fe94387",
+      "combinedBaseText": "⚠️ <b>Коригування графіка на 01:30</b>\n🔔 До планового часу: 15 хв\n📆 Субота, 12.12.2026\n\n🟢 <b>За графіком вмикаємо світло:</b>\n🔋 Підгрупа 3.1\n🔋 Підгрупа 3.2\n\n🌑 <b>Залишаються без світла:</b>\n⚫️ Підгрупа 5.1\n⚫️ Підгрупа 6.2\n\n🔄 Змінено підгрупи: 2.1, 4.2, 6.1",
+      "editedAt": "2026-12-11T23:15:50.136Z"
     }
   },
   "cleanedDuplicatePosts": [
@@ -1550,7 +1555,7 @@
       ],
       "2.1": [
         [
-          270,
+          360,
           510
         ],
         [
@@ -1609,7 +1614,7 @@
       "4.2": [
         [
           0,
-          90
+          60
         ],
         [
           480,
@@ -1645,10 +1650,6 @@
         ]
       ],
       "6.1": [
-        [
-          60,
-          300
-        ],
         [
           750,
           1110
@@ -2066,6 +2067,12 @@
       "messageId": 1974,
       "hash": "b65c6995ce3f6c9a8bc0c56e21c07f659273bb842725388b83df9965ddad1018",
       "updatedAt": "2026-12-11T19:55:46.050Z"
+    },
+    "2026-12-12@90": {
+      "messageId": 1979,
+      "hash": "34b2d3636a63ad01764f7dfee5d31d0c519f62ee112e8af6d13176919fe94387",
+      "combined": true,
+      "updatedAt": "2026-12-11T23:15:50.136Z"
     }
   },
   "announcements": {
@@ -3204,7 +3211,7 @@
       ],
       "2.1": [
         [
-          270,
+          360,
           510
         ],
         [
@@ -3263,7 +3270,7 @@
       "4.2": [
         [
           0,
-          90
+          60
         ],
         [
           480,
@@ -3299,10 +3306,6 @@
         ]
       ],
       "6.1": [
-        [
-          60,
-          300
-        ],
         [
           750,
           1110
@@ -3358,18 +3361,18 @@
       "revision": 14
     },
     "2026-12-12": {
-      "hash": "07fad9d374f206b0042e394b8f1f0d9a8f7e3f16f50fd3e891f52a0c5790c154",
-      "revision": 0
+      "hash": "d7e8866fb03dc7021dc2896170737f2cda53fcf6c5757df08a8cb48f784fb952",
+      "revision": 1
     }
   },
   "pinnedGraphic": {
     "messageId": 31,
     "date": "2026-12-12",
-    "hash": "e22f24fb970328f4a9527900d058ce7d041beff87d3a5b29b374576d8b99ee8a",
+    "hash": "798d4272b63729d551868f506fb07c2311709e3b70de06eb620c6104c741db1b",
     "formatVersion": 1,
     "pinned": true,
     "publishedAt": "2026-10-16T22:38:16.079Z",
     "pinnedAt": "2026-10-16T22:38:16.257Z",
-    "editedAt": "2026-12-11T22:01:18.747Z"
+    "editedAt": "2026-12-11T23:15:47.032Z"
   }
 }
