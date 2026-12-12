@@ -128,13 +128,13 @@
       "publishedAt": "2026-12-11T19:55:47.720Z"
     },
     "2026-12-12/сьогодні/all": {
-      "hash": "5ac0a59e8b8bf04fe69932be91c155ca04fa9d015d3b64f4b7bc3c69b35260d0",
-      "messageId": 2025,
-      "revision": 21,
+      "hash": "5716489086e0962872feb9b72109bc5562321e9ba4b678ec276b0a0069de6d10",
+      "messageId": 2028,
+      "revision": 22,
       "formatVersion": 7,
       "headingState": "updated",
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-12T15:20:47.848Z"
+      "publishedAt": "2026-12-12T16:15:56.297Z"
     }
   },
   "events": {
@@ -648,12 +648,20 @@
       "leadMinutes": 29,
       "formatVersion": 5,
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-12T15:31:11.121Z"
+      "publishedAt": "2026-12-12T15:31:11.121Z",
+      "correctedHash": "34be97c49f31d9336d82dc934442dfee48b0c68703e0b6a8e442cb1aafcd41c6",
+      "editedAt": "2026-12-12T16:15:56.540Z"
     },
     "2026-12-12@18:30#pre30": {
       "claimed": true,
-      "formatVersion": 5,
-      "recoveredAt": "2026-12-12T16:05:33.823Z"
+      "formatVersion": 6,
+      "recoveredAt": "2026-12-12T16:05:33.823Z",
+      "messageId": 2029,
+      "leadMinutes": 15,
+      "combinedCorrectionHash": "bb9529121ea1d306e959d750f7495d2dfbac4f856744ef09d6ace1502faec178",
+      "combinedBaseText": "⚠️ <b>Коригування графіка на 18:30</b>\n🔔 До планового часу: 15 хв\n📆 Субота, 12.12.2026\n\n🔴 <b>За графіком вимикаємо світло:</b>\n🪫 Підгрупа 3.1\n🪫 Підгрупа 4.1\n\n🟢 <b>За графіком вмикаємо світло:</b>\n🔋 Підгрупа 5.1\n\n🌑 <b>Залишаються без світла:</b>\n⚫️ Підгрупа 1.1\n⚫️ Підгрупа 1.2\n⚫️ Підгрупа 2.1\n⚫️ Підгрупа 2.2\n⚫️ Підгрупа 3.2\n⚫️ Підгрупа 4.2\n⚫️ Підгрупа 6.1\n\n🔄 Змінено підгрупи: 2.1, 5.1, 6.2",
+      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
+      "editedAt": "2026-12-12T16:15:58.105Z"
     }
   },
   "cleanedDuplicatePosts": [
@@ -1688,7 +1696,7 @@
         ],
         [
           840,
-          1200
+          1140
         ]
       ],
       "2.2": [
@@ -1764,7 +1772,7 @@
         ],
         [
           750,
-          1140
+          1110
         ],
         [
           1350,
@@ -1798,7 +1806,7 @@
         ],
         [
           690,
-          1110
+          1080
         ],
         [
           1350,
@@ -2282,6 +2290,12 @@
       "messageId": 2026,
       "hash": "872be7c888be989306752d7aea5bfb48d01a229ec870e2b0cd19c7aa60012bf0",
       "updatedAt": "2026-12-12T15:20:49.405Z"
+    },
+    "2026-12-12@1110": {
+      "messageId": 2029,
+      "hash": "bb9529121ea1d306e959d750f7495d2dfbac4f856744ef09d6ace1502faec178",
+      "combined": true,
+      "updatedAt": "2026-12-12T16:15:58.105Z"
     }
   },
   "announcements": {
@@ -3425,7 +3439,7 @@
         ],
         [
           840,
-          1200
+          1140
         ]
       ],
       "2.2": [
@@ -3501,7 +3515,7 @@
         ],
         [
           750,
-          1140
+          1110
         ],
         [
           1350,
@@ -3535,7 +3549,7 @@
         ],
         [
           690,
-          1110
+          1080
         ],
         [
           1350,
@@ -3574,18 +3588,18 @@
       "revision": 14
     },
     "2026-12-12": {
-      "hash": "8fcb746869c44eda2a325c290ec35444afd19e2403da9ee68a9731d2c88e1a4c",
-      "revision": 21
+      "hash": "93bf833c1b87d5673e039a8e12795d3a58df6d4b5bce4015ab9ff37b0e64e3e5",
+      "revision": 22
     }
   },
   "pinnedGraphic": {
     "messageId": 31,
     "date": "2026-12-12",
-    "hash": "9b3630ad7aaa368c0519e506175f428285c51a06707adf6cd898746322c58e80",
+    "hash": "335583f957b6796d81d898ece776b5c7f33d8be5b4d24ad5b1be80974079862b",
     "formatVersion": 1,
     "pinned": true,
     "publishedAt": "2026-10-16T22:38:16.079Z",
     "pinnedAt": "2026-10-16T22:38:16.257Z",
-    "editedAt": "2026-12-12T15:20:46.155Z"
+    "editedAt": "2026-12-12T16:15:54.677Z"
   }
 }
