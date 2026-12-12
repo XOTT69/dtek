@@ -133,8 +133,9 @@
       "revision": 12,
       "formatVersion": 7,
       "headingState": "updated",
-      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бориспільський\",\"Броварський\",\"Бучанський\",\"Вишгородський\"]}",
-      "publishedAt": "2026-12-12T06:55:39.812Z"
+      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
+      "publishedAt": "2026-12-12T06:55:39.812Z",
+      "emergencyEditedAt": "2026-12-12T09:01:12.884Z"
     }
   },
   "events": {
@@ -566,6 +567,13 @@
       "combinedCorrectionHash": "1aad6ba568f81ffc41634a606da5225c15f3b7c0e65f9434268963b60ff30581",
       "combinedBaseText": "⚠️ <b>Коригування графіка на 08:30</b>\n🔔 До планового часу: 20 хв\n📆 Субота, 12.12.2026\n\n🟢 <b>За графіком вмикаємо світло:</b>\n🔋 Підгрупа 1.1\n🔋 Підгрупа 1.2\n\n🌑 <b>Залишаються без світла:</b>\n⚫️ Підгрупа 2.1\n⚫️ Підгрупа 3.1\n⚫️ Підгрупа 3.2\n⚫️ Підгрупа 4.1\n⚫️ Підгрупа 4.2\n\n🔄 Змінено підгрупи: 2.1",
       "editedAt": "2026-12-12T06:10:55.036Z"
+    },
+    "2026-12-12@11:30#pre30": {
+      "messageId": 2003,
+      "leadMinutes": 29,
+      "formatVersion": 5,
+      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
+      "publishedAt": "2026-12-12T09:01:19.512Z"
     }
   },
   "cleanedDuplicatePosts": [
@@ -1721,19 +1729,17 @@
       "kind": "екстрені",
       "scope": "districts",
       "districts": [
-        "Бориспільський",
-        "Броварський",
         "Бучанський",
-        "Вишгородський"
+        "Обухівський"
       ],
-      "sourceUrl": "https://t.me/dtek_ua/4925"
+      "sourceUrl": "https://t.me/dtek_ua/4950"
     },
-    "lastId": 4925,
-    "lastSignature": "382e3b85a95730f3d1db3849a44e8139676caa09af718b6e628a108b69b8bbf3",
-    "lastSourceUrl": "https://t.me/dtek_ua/4925",
-    "lastObservedAt": "2026-12-03T11:15:47.597Z",
-    "lastSourcePublishedAt": "2026-12-03T11:14:02.000Z",
-    "messageId": 1573,
+    "lastId": 4950,
+    "lastSignature": "9674a3761d79841218fe5936a289c8222b0c48962ff5bb246cc58cebb18707f5",
+    "lastSourceUrl": "https://t.me/dtek_ua/4950",
+    "lastObservedAt": "2026-12-12T09:01:12.884Z",
+    "lastSourcePublishedAt": "2026-12-12T08:57:34.000Z",
+    "messageId": 2002,
     "formatVersion": 2
   },
   "corrections": {
@@ -3451,11 +3457,11 @@
   "pinnedGraphic": {
     "messageId": 31,
     "date": "2026-12-12",
-    "hash": "816d1c1bbc3090a64dd4185b0a19b642c35cbb74583665c02affb3f2fd4ef27f",
+    "hash": "f7105072714adab2ad9edbc24dfa1fd5810ffc36ea24b30c875fdac1fb3559dd",
     "formatVersion": 1,
     "pinned": true,
     "publishedAt": "2026-10-16T22:38:16.079Z",
     "pinnedAt": "2026-10-16T22:38:16.257Z",
-    "editedAt": "2026-12-12T06:55:38.374Z"
+    "editedAt": "2026-12-12T09:01:17.977Z"
   }
 }
