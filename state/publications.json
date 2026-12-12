@@ -128,13 +128,13 @@
       "publishedAt": "2026-12-11T19:55:47.720Z"
     },
     "2026-12-12/сьогодні/all": {
-      "hash": "9b3bc5de13aefb2524c9d50c082782c86ab8fc34c5d922cbba7ab407a62870ac",
-      "messageId": 1999,
-      "revision": 11,
+      "hash": "543508d6d164f85ec543a6dbcba305cf600b18ac3479486d469bcdebc17d9f31",
+      "messageId": 2000,
+      "revision": 12,
       "formatVersion": 7,
       "headingState": "updated",
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бориспільський\",\"Броварський\",\"Бучанський\",\"Вишгородський\"]}",
-      "publishedAt": "2026-12-12T06:10:53.799Z"
+      "publishedAt": "2026-12-12T06:55:39.812Z"
     }
   },
   "events": {
@@ -1605,6 +1605,10 @@
       ],
       "2.2": [
         [
+          540,
+          690
+        ],
+        [
           840,
           1170
         ]
@@ -2147,6 +2151,11 @@
       "hash": "1aad6ba568f81ffc41634a606da5225c15f3b7c0e65f9434268963b60ff30581",
       "combined": true,
       "updatedAt": "2026-12-12T06:10:55.036Z"
+    },
+    "2026-12-12@540": {
+      "messageId": 2001,
+      "hash": "c28903edbc32d357153b87ff7bfb79382546eb93dc2a580db0deb8859dd05248",
+      "updatedAt": "2026-12-12T06:55:41.190Z"
     }
   },
   "announcements": {
@@ -3295,6 +3304,10 @@
       ],
       "2.2": [
         [
+          540,
+          690
+        ],
+        [
           840,
           1170
         ]
@@ -3431,18 +3444,18 @@
       "revision": 14
     },
     "2026-12-12": {
-      "hash": "a8e8b4affa26b65ab890bd537d59563131df5f7e8064f1ca86292f53ce32a7b2",
-      "revision": 11
+      "hash": "2d05aca752704f895182f3b7999bb2e06db54167c020e0a19a1c328b2b741164",
+      "revision": 12
     }
   },
   "pinnedGraphic": {
     "messageId": 31,
     "date": "2026-12-12",
-    "hash": "aa3aef963823311dec4a0094eae62860469fe69afc3d4dbcd5c947a2e7773102",
+    "hash": "816d1c1bbc3090a64dd4185b0a19b642c35cbb74583665c02affb3f2fd4ef27f",
     "formatVersion": 1,
     "pinned": true,
     "publishedAt": "2026-10-16T22:38:16.079Z",
     "pinnedAt": "2026-10-16T22:38:16.257Z",
-    "editedAt": "2026-12-12T06:10:52.163Z"
+    "editedAt": "2026-12-12T06:55:38.374Z"
   }
 }
