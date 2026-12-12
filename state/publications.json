@@ -610,6 +610,13 @@
       "publishedAt": "2026-12-12T12:01:21.440Z",
       "correctedHash": "851098b90705abb862dad4c6763d84f441249611d344ad690498a1ff9f3d8d87",
       "editedAt": "2026-12-12T12:10:49.288Z"
+    },
+    "2026-12-12@15:00#pre30": {
+      "messageId": 2015,
+      "leadMinutes": 29,
+      "formatVersion": 5,
+      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
+      "publishedAt": "2026-12-12T12:31:11.285Z"
     }
   },
   "cleanedDuplicatePosts": [
