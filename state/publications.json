@@ -733,6 +733,13 @@
       "claimed": true,
       "formatVersion": 5,
       "recoveredAt": "2026-12-13T19:35:39.878Z"
+    },
+    "2026-12-13@22:30#pre30": {
+      "messageId": 2080,
+      "leadMinutes": 29,
+      "formatVersion": 5,
+      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
+      "publishedAt": "2026-12-13T20:01:15.885Z"
     }
   },
   "cleanedDuplicatePosts": [
