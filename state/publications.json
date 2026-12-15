@@ -120,13 +120,13 @@
       "publishedAt": "2026-12-14T21:31:06.865Z"
     },
     "2026-12-15/сьогодні/all": {
-      "hash": "9e5fd3e19769af8014b7de880da1d3f7683cb9514bb6dc48a98fcdd407f3bd31",
-      "messageId": 2162,
-      "revision": 17,
+      "hash": "42c9e9be26380427c6413c97c3ec519b1c734ddca65bda0123eeedce6ccc15c9",
+      "messageId": 2166,
+      "revision": 18,
       "formatVersion": 7,
       "headingState": "updated",
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-15T14:10:48.993Z"
+      "publishedAt": "2026-12-15T17:05:37.843Z"
     }
   },
   "events": {
@@ -659,14 +659,18 @@
       "leadMinutes": 29,
       "formatVersion": 5,
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-15T16:31:12.269Z"
+      "publishedAt": "2026-12-15T16:31:12.269Z",
+      "correctedHash": "ab158e4be7ea0ed8a6a1091ac4cb98b941233d34be079f8a7efa4a4b48847d53",
+      "editedAt": "2026-12-15T17:05:38.019Z"
     },
     "2026-12-15@19:30#pre30": {
       "messageId": 2165,
       "leadMinutes": 29,
       "formatVersion": 5,
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-15T17:01:22.742Z"
+      "publishedAt": "2026-12-15T17:01:22.742Z",
+      "correctedHash": "456700d954c35c37109e92b99672f75bbd47e5691a76ae0038e7372a61375d6d",
+      "editedAt": "2026-12-15T17:05:38.186Z"
     }
   },
   "cleanedDuplicatePosts": [
@@ -1849,7 +1853,7 @@
         ],
         [
           1110,
-          1200
+          1140
         ]
       ],
       "5.2": [
@@ -2367,6 +2371,11 @@
       "hash": "82843b9bf4a12fe907e89b953303bd6611e581c4c5692db33b90c13703b5bb87",
       "combined": true,
       "updatedAt": "2026-12-15T14:10:50.743Z"
+    },
+    "2026-12-15@1200": {
+      "messageId": 2167,
+      "hash": "dc6dc9c731c0fb7deb21f8b96e87c52f79992a6b45e367c00f593b812bcfb5f8",
+      "updatedAt": "2026-12-15T17:05:39.812Z"
     }
   },
   "announcements": {
@@ -3658,7 +3667,7 @@
         ],
         [
           1110,
-          1200
+          1140
         ]
       ],
       "5.2": [
@@ -3735,8 +3744,8 @@
       "revision": 6
     },
     "2026-12-15": {
-      "hash": "5a6fd918cf5cc3dfbea29d36e28d99dafec0ea1aac4c2f7c7db2b88cc1dd9ca3",
-      "revision": 17
+      "hash": "cdd16e2ab3ff31dcc59bae329ef22582b4f80dd34b806d2d09316bd6f33e5cce",
+      "revision": 18
     }
   },
   "pinnedGraphic": {
