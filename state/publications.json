@@ -713,6 +713,13 @@
       "formatVersion": 5,
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
       "publishedAt": "2026-12-15T21:01:21.237Z"
+    },
+    "2026-12-16@00:00#pre30": {
+      "messageId": 2180,
+      "leadMinutes": 29,
+      "formatVersion": 5,
+      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
+      "publishedAt": "2026-12-15T21:31:10.067Z"
     }
   },
   "cleanedDuplicatePosts": [
