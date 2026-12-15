@@ -120,13 +120,13 @@
       "publishedAt": "2026-12-14T21:31:06.865Z"
     },
     "2026-12-15/сьогодні/all": {
-      "hash": "f2b76306e5dbf6be9562a3b89555caa0e4ecc895f8df911cafdf4f540af324c9",
-      "messageId": 2149,
-      "revision": 12,
+      "hash": "13c9bc035ad7d70113dc3843591a2c903f2f8d995af88197b615e2b6debb578f",
+      "messageId": 2150,
+      "revision": 13,
       "formatVersion": 7,
       "headingState": "updated",
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-15T10:05:46.767Z"
+      "publishedAt": "2026-12-15T10:10:48.527Z"
     }
   },
   "events": {
@@ -588,17 +588,17 @@
       "formatVersion": 5,
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
       "publishedAt": "2026-12-15T09:31:12.206Z",
-      "correctedHash": "2b746ee10a87291167c86e2b57a76fed7e57f10a177a5e0aa05fa5083c50379b",
-      "editedAt": "2026-12-15T10:05:46.982Z"
+      "correctedHash": "b42f97313ac27e8d8ea199f55b8200042e0deca3de641102163c7d40e15b80d8",
+      "editedAt": "2026-12-15T10:10:48.698Z"
     },
     "2026-12-15@12:30#pre30": {
       "messageId": 2148,
-      "leadMinutes": 25,
+      "leadMinutes": 20,
       "formatVersion": 6,
-      "combinedCorrectionHash": "2b8592fd17f9ced91e34eba7370cdc5fcee3f8e68644e029b05bce5b6dcc928c",
-      "combinedBaseText": "⚠️ <b>Коригування графіка на 12:30</b>\n🔔 До планового часу: 25 хв\n📆 Вівторок, 15.12.2026\n\n🔴 <b>За графіком вимикаємо світло:</b>\n🪫 Підгрупа 5.2\n🪫 Підгрупа 6.1\n\n🌑 <b>Залишаються без світла:</b>\n⚫️ Підгрупа 2.1\n⚫️ Підгрупа 2.2\n⚫️ Підгрупа 3.1\n⚫️ Підгрупа 3.2\n⚫️ Підгрупа 4.1\n⚫️ Підгрупа 4.2\n⚫️ Підгрупа 6.2\n\n🔄 Змінено підгрупи: 3.1, 4.1, 4.2, 6.2",
+      "combinedCorrectionHash": "fb5ec75a998df60fe53efb5264445fa74d9670656d6779dad8d4b1a1f4906d26",
+      "combinedBaseText": "⚠️ <b>Коригування графіка на 12:30</b>\n🔔 До планового часу: 20 хв\n📆 Вівторок, 15.12.2026\n\n🔴 <b>За графіком вимикаємо світло:</b>\n🪫 Підгрупа 5.2\n🪫 Підгрупа 6.1\n🪫 Підгрупа 6.2\n\n🌑 <b>Залишаються без світла:</b>\n⚫️ Підгрупа 2.1\n⚫️ Підгрупа 2.2\n⚫️ Підгрупа 3.1\n⚫️ Підгрупа 3.2\n⚫️ Підгрупа 4.1\n⚫️ Підгрупа 4.2\n\n🔄 Змінено підгрупи: 3.1, 5.1, 6.2",
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "editedAt": "2026-12-15T10:05:48.395Z"
+      "editedAt": "2026-12-15T10:10:50.576Z"
     }
   },
   "cleanedDuplicatePosts": [
@@ -1713,7 +1713,7 @@
         ],
         [
           600,
-          840
+          930
         ],
         [
           1110,
@@ -1772,7 +1772,7 @@
           630
         ],
         [
-          810,
+          840,
           1200
         ]
       ],
@@ -1810,7 +1810,7 @@
           630
         ],
         [
-          720,
+          750,
           1050
         ],
         [
@@ -2272,9 +2272,9 @@
     },
     "2026-12-15@750": {
       "messageId": 2148,
-      "hash": "2b8592fd17f9ced91e34eba7370cdc5fcee3f8e68644e029b05bce5b6dcc928c",
+      "hash": "fb5ec75a998df60fe53efb5264445fa74d9670656d6779dad8d4b1a1f4906d26",
       "combined": true,
-      "updatedAt": "2026-12-15T10:05:48.395Z"
+      "updatedAt": "2026-12-15T10:10:50.576Z"
     }
   },
   "announcements": {
@@ -3498,7 +3498,7 @@
         ],
         [
           600,
-          840
+          930
         ],
         [
           1110,
@@ -3557,7 +3557,7 @@
           630
         ],
         [
-          810,
+          840,
           1200
         ]
       ],
@@ -3595,7 +3595,7 @@
           630
         ],
         [
-          720,
+          750,
           1050
         ],
         [
@@ -3635,8 +3635,8 @@
       "revision": 6
     },
     "2026-12-15": {
-      "hash": "a37b894df2ce5325b364d23736eec3b24ca0800a61f3469a73136631d9dddcdb",
-      "revision": 12
+      "hash": "2e7b985e13402afcc9fc2933cd3b1f5ad7f5397f6d9b273a2dab069d6be42f6f",
+      "revision": 13
     }
   },
   "pinnedGraphic": {
