@@ -120,13 +120,13 @@
       "publishedAt": "2026-12-15T21:55:36.705Z"
     },
     "2026-12-16/сьогодні/all": {
-      "hash": "0a53b3158993e7201b882d181a3ba1c6d8c40cd81cdb049db22ce1de347c9eb1",
-      "messageId": 2222,
-      "revision": 15,
+      "hash": "89de7e76c94595d02af51d217db0b89aedf1a29204a09dac5ee1e99ab6e17a04",
+      "messageId": 2226,
+      "revision": 16,
       "formatVersion": 7,
       "headingState": "updated",
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-16T17:45:56.966Z"
+      "publishedAt": "2026-12-16T19:35:38.061Z"
     }
   },
   "events": {
@@ -687,10 +687,13 @@
     },
     "2026-12-16@22:00#pre30": {
       "messageId": 2225,
-      "leadMinutes": 29,
-      "formatVersion": 5,
+      "leadMinutes": 25,
+      "formatVersion": 6,
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-16T19:31:08.527Z"
+      "publishedAt": "2026-12-16T19:31:08.527Z",
+      "combinedCorrectionHash": "686cc7d93e494e0eb1a08d61200b95071cba41441fbc9182064acacbdaa0d282",
+      "combinedBaseText": "⚠️ <b>Коригування графіка на 22:00</b>\n🔔 До планового часу: 25 хв\n📆 Середа, 16.12.2026\n\n🔄 Раніше заплановане перемикання на цей час скасовано або перенесено.\n\n🌑 <b>Залишаються без світла:</b>\n⚫️ Підгрупа 3.1\n⚫️ Підгрупа 3.2\n⚫️ Підгрупа 4.1\n⚫️ Підгрупа 4.2\n⚫️ Підгрупа 5.1\n⚫️ Підгрупа 5.2\n⚫️ Підгрупа 6.1\n⚫️ Підгрупа 6.2\n\n🔄 Змінено підгрупи: 3.1, 3.2",
+      "editedAt": "2026-12-16T19:35:39.383Z"
     }
   },
   "cleanedDuplicatePosts": [
@@ -1829,7 +1832,7 @@
         ],
         [
           900,
-          1320
+          1440
         ]
       ],
       "3.2": [
@@ -1839,7 +1842,7 @@
         ],
         [
           990,
-          1320
+          1440
         ]
       ],
       "4.1": [
@@ -2387,6 +2390,12 @@
       "hash": "0dab64321ea6ef1a808d823a24b39db34e865fd6909d3e78a33f6cf18787a751",
       "combined": true,
       "updatedAt": "2026-12-16T17:45:58.321Z"
+    },
+    "2026-12-16@1320": {
+      "messageId": 2225,
+      "hash": "686cc7d93e494e0eb1a08d61200b95071cba41441fbc9182064acacbdaa0d282",
+      "combined": true,
+      "updatedAt": "2026-12-16T19:35:39.383Z"
     }
   },
   "announcements": {
@@ -3634,7 +3643,7 @@
         ],
         [
           900,
-          1320
+          1440
         ]
       ],
       "3.2": [
@@ -3644,7 +3653,7 @@
         ],
         [
           990,
-          1320
+          1440
         ]
       ],
       "4.1": [
@@ -3755,18 +3764,18 @@
       "revision": 22
     },
     "2026-12-16": {
-      "hash": "3fb4394b03babdf28e9249584ba39b25e43e7b30abbe6d2454d8f54c2e21b316",
-      "revision": 15
+      "hash": "60bc5b63d7b9bf1c586ed1dadbe4f69b8f7fd0bd164cf6acb16cb7ba01dbfbdb",
+      "revision": 16
     }
   },
   "pinnedGraphic": {
     "messageId": 31,
     "date": "2026-12-16",
-    "hash": "04edee968c452b305ee246908941252852afc45df262b97f03c71b427b16883f",
+    "hash": "05b248d0d1802ad9d075279b2a88e8bcc8f1e195cf264892753183ebed3725ef",
     "formatVersion": 1,
     "pinned": true,
     "publishedAt": "2026-10-16T22:38:16.079Z",
     "pinnedAt": "2026-10-16T22:38:16.257Z",
-    "editedAt": "2026-12-16T17:45:55.385Z"
+    "editedAt": "2026-12-16T19:35:36.703Z"
   }
 }
