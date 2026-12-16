@@ -530,14 +530,18 @@
       "leadMinutes": 30,
       "formatVersion": 5,
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-16T00:31:03.512Z"
+      "publishedAt": "2026-12-16T00:31:03.512Z",
+      "correctedHash": "825220a5c9bb3fb65d65d35a5acaead8691c56c7c2a3819a18a3aa3dd532f3f3",
+      "editedAt": "2026-12-16T01:20:53.572Z"
     },
     "2026-12-16@03:30#pre30": {
       "messageId": 2187,
       "leadMinutes": 29,
       "formatVersion": 5,
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-16T01:01:23.791Z"
+      "publishedAt": "2026-12-16T01:01:23.791Z",
+      "correctedHash": "6314d90cf9e38fb99a75bbb945f359f4bcb855bf200561208c670c3ab157f61a",
+      "editedAt": "2026-12-16T01:20:53.790Z"
     }
   },
   "cleanedDuplicatePosts": [
@@ -1632,7 +1636,7 @@
       "1.1": [
         [
           180,
-          510
+          450
         ],
         [
           780,
@@ -1642,27 +1646,31 @@
       "1.2": [
         [
           180,
-          630
+          450
         ],
         [
           780,
-          1110
+          1230
         ]
       ],
       "2.1": [
         [
           180,
-          450
+          510
         ],
         [
           840,
+          1110
+        ],
+        [
+          1230,
           1260
         ]
       ],
       "2.2": [
         [
-          180,
-          450
+          360,
+          630
         ],
         [
           840,
@@ -2203,9 +2211,9 @@
       "updatedAt": "2026-12-15T20:25:41.145Z"
     },
     "2026-12-16@180": {
-      "messageId": 2179,
-      "hash": "3c175cc74db174dc3e0e78dd0480d1231e7c22229695e498edbe2f522d139694",
-      "updatedAt": "2026-12-15T21:10:53.574Z"
+      "messageId": 2189,
+      "hash": "2dd47e211365bb5a6be86cb24567e08e71006866c8d58bbd3bb72dfcfb4f5a37",
+      "updatedAt": "2026-12-16T01:20:55.229Z"
     },
     "2026-12-16@120": {
       "messageId": 2185,
@@ -3594,11 +3602,11 @@
   "pinnedGraphic": {
     "messageId": 31,
     "date": "2026-12-16",
-    "hash": "aabf7c98c89162a6b8988b1d6c3e26112ae52bf5578ec11bf2109bc1b7a703d7",
+    "hash": "b28a13bef5cbf1c7dc86eaf23807cebe757a7edbaed2e92b2aac715decee7ed3",
     "formatVersion": 1,
     "pinned": true,
     "publishedAt": "2026-10-16T22:38:16.079Z",
     "pinnedAt": "2026-10-16T22:38:16.257Z",
-    "editedAt": "2026-12-15T22:35:44.986Z"
+    "editedAt": "2026-12-16T01:20:52.866Z"
   }
 }
