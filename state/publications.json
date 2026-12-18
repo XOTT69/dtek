@@ -120,13 +120,13 @@
       "publishedAt": "2026-12-17T20:31:07.894Z"
     },
     "2026-12-18/сьогодні/all": {
-      "hash": "3263564d694f615ab74abd835b6a1cf3d164c3d7fe2dbb2880be588118590e7e",
-      "messageId": 2321,
-      "revision": 13,
+      "hash": "eac12125f103bcb5703d99dec9a13e7fa24f696f8d9b7435f002261014f69713",
+      "messageId": 2323,
+      "revision": 14,
       "formatVersion": 7,
       "headingState": "updated",
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-18T11:40:52.096Z"
+      "publishedAt": "2026-12-18T11:50:51.285Z"
     }
   },
   "events": {
@@ -1762,7 +1762,7 @@
         ],
         [
           450,
-          870
+          900
         ],
         [
           1110,
@@ -1814,7 +1814,7 @@
         ],
         [
           630,
-          990
+          960
         ],
         [
           1350,
@@ -1828,10 +1828,6 @@
         ],
         [
           630,
-          900
-        ],
-        [
-          990,
           1080
         ],
         [
@@ -2418,9 +2414,9 @@
       "updatedAt": "2026-12-18T10:06:09.345Z"
     },
     "2026-12-18@870": {
-      "messageId": 2322,
-      "hash": "e7e0080b72d98e0aca306e599d7a179fb9e7979f339a398141db60a1e9dc9d19",
-      "updatedAt": "2026-12-18T11:40:53.448Z"
+      "messageId": 2324,
+      "hash": "fb828845517df279bd19bcc63c02033bcfaa42f3b07d084433032c6fae14f65f",
+      "updatedAt": "2026-12-18T11:50:52.720Z"
     }
   },
   "announcements": {
@@ -3652,7 +3648,7 @@
         ],
         [
           450,
-          870
+          900
         ],
         [
           1110,
@@ -3704,7 +3700,7 @@
         ],
         [
           630,
-          990
+          960
         ],
         [
           1350,
@@ -3718,10 +3714,6 @@
         ],
         [
           630,
-          900
-        ],
-        [
-          990,
           1080
         ],
         [
@@ -3833,18 +3825,18 @@
       "revision": 15
     },
     "2026-12-18": {
-      "hash": "d552c2a81dfdbbe018b180c55c27de3f22c4f80df69ec81e0e920eb350253d03",
-      "revision": 13
+      "hash": "c7358ac8d99b8c6709c6c010eac9050bba1ae273cbc4f9ca90d357d54f0ab1a5",
+      "revision": 14
     }
   },
   "pinnedGraphic": {
     "messageId": 31,
     "date": "2026-12-18",
-    "hash": "07f435a0b5e4777c4490bf27d7840ed310636f422d281b00d7532d1c6f916f23",
+    "hash": "fc33cb5edb8a5126a1d33289b91e11298bdc00e11a67660b61e8561453fea8e5",
     "formatVersion": 1,
     "pinned": true,
     "publishedAt": "2026-10-16T22:38:16.079Z",
     "pinnedAt": "2026-10-16T22:38:16.257Z",
-    "editedAt": "2026-12-18T11:40:50.636Z"
+    "editedAt": "2026-12-18T11:50:49.869Z"
   }
 }
