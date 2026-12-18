@@ -1,22 +1,5 @@
 {
   "publications": {
-    "2026-12-11/завтра/all": {
-      "hash": "49616d1f8119b1890a4488c4c20275aec75dcc025446f12b1ee4c462ff436974",
-      "messageId": 1923,
-      "revision": 1,
-      "formatVersion": 7,
-      "headingState": "updated",
-      "publishedAt": "2026-12-10T20:51:05.293Z"
-    },
-    "2026-12-11/сьогодні/all": {
-      "hash": "7d39be89b8d8929007e2f19d7505891bf70983b3672c9407d8ed563dde315efd",
-      "messageId": 1973,
-      "revision": 14,
-      "formatVersion": 7,
-      "headingState": "updated",
-      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бориспільський\",\"Броварський\",\"Бучанський\",\"Вишгородський\"]}",
-      "publishedAt": "2026-12-11T19:55:43.710Z"
-    },
     "2026-12-12/завтра/all": {
       "hash": "c45d8210d0982252dd7fb2e668b8bca7b4927dd62db84edc4ac2d37ae6cdfaa4",
       "messageId": 1975,
@@ -135,193 +118,18 @@
       "formatVersion": 7,
       "headingState": "updated",
       "publishedAt": "2026-12-18T21:40:55.065Z"
+    },
+    "2026-12-19/сьогодні/all": {
+      "hash": "76ead1363d571e65f5de11327cb716cb3b5d50150dfa1c379518fda733fdf719",
+      "messageId": 2356,
+      "revision": 2,
+      "formatVersion": 7,
+      "headingState": "updated",
+      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
+      "publishedAt": "2026-12-18T22:01:15.460Z"
     }
   },
   "events": {
-    "2026-12-16@00:00#pre30": {
-      "messageId": 2180,
-      "leadMinutes": 29,
-      "formatVersion": 5,
-      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-15T21:31:10.067Z"
-    },
-    "2026-12-16@03:00#pre30": {
-      "messageId": 2186,
-      "leadMinutes": 30,
-      "formatVersion": 5,
-      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-16T00:31:03.512Z",
-      "correctedHash": "825220a5c9bb3fb65d65d35a5acaead8691c56c7c2a3819a18a3aa3dd532f3f3",
-      "editedAt": "2026-12-16T01:20:53.572Z"
-    },
-    "2026-12-16@03:30#pre30": {
-      "messageId": 2187,
-      "leadMinutes": 29,
-      "formatVersion": 5,
-      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-16T01:01:23.791Z",
-      "correctedHash": "6314d90cf9e38fb99a75bbb945f359f4bcb855bf200561208c670c3ab157f61a",
-      "editedAt": "2026-12-16T01:20:53.790Z"
-    },
-    "2026-12-16@06:00#pre30": {
-      "messageId": 2190,
-      "leadMinutes": 30,
-      "formatVersion": 5,
-      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-16T03:31:03.363Z",
-      "correctedHash": "3cf6e852218b2654e6e4a27b149b120f614085d005bb7c6df22a1fdffc6a742b",
-      "editedAt": "2026-12-16T04:20:45.950Z"
-    },
-    "2026-12-16@07:00#pre30": {
-      "messageId": 2197,
-      "leadMinutes": 30,
-      "formatVersion": 5,
-      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-16T04:31:01.648Z",
-      "correctedHash": "dbe6be83e27ee7b228419616a2de4258fa5ef8237e9ce76163a15af125c3cc5e",
-      "editedAt": "2026-12-16T04:55:36.321Z"
-    },
-    "2026-12-16@07:30#pre30": {
-      "messageId": 2200,
-      "leadMinutes": 29,
-      "formatVersion": 5,
-      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-16T05:01:17.489Z"
-    },
-    "2026-12-16@08:00#pre30": {
-      "messageId": 2201,
-      "leadMinutes": 30,
-      "formatVersion": 5,
-      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-16T05:31:03.207Z",
-      "correctedHash": "abda0f09992d7f5fd5edd48d753b5db674b7d2c6536f4939b23d15630ac7b50d",
-      "editedAt": "2026-12-16T06:10:45.715Z"
-    },
-    "2026-12-16@08:30#pre30": {
-      "messageId": 2203,
-      "leadMinutes": 25,
-      "formatVersion": 6,
-      "combinedCorrectionHash": "ea56d14d90a4072f8da0ebb24e5381635c75e8bbf8cb1ef56a97ee3edd51906d",
-      "combinedBaseText": "⚠️ <b>Коригування графіка на 08:30</b>\n🔔 До планового часу: 25 хв\n📆 Середа, 16.12.2026\n\n🟢 <b>За графіком вмикаємо світло:</b>\n🔋 Підгрупа 2.1\n\n🌑 <b>Залишаються без світла:</b>\n⚫️ Підгрупа 2.2\n⚫️ Підгрупа 3.1\n⚫️ Підгрупа 3.2\n⚫️ Підгрупа 4.1\n⚫️ Підгрупа 4.2\n\n🔄 Змінено підгрупи: 1.1, 1.2, 2.1, 5.2, 6.2",
-      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "editedAt": "2026-12-16T06:05:48.992Z"
-    },
-    "2026-12-16@09:30#pre30": {
-      "messageId": 2206,
-      "leadMinutes": 29,
-      "formatVersion": 5,
-      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-16T07:01:18.950Z"
-    },
-    "2026-12-16@10:00#pre30": {
-      "messageId": 2207,
-      "leadMinutes": 29,
-      "formatVersion": 5,
-      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-16T07:31:05.878Z"
-    },
-    "2026-12-16@10:30#pre30": {
-      "messageId": 2208,
-      "leadMinutes": 29,
-      "formatVersion": 5,
-      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-16T08:01:21.809Z"
-    },
-    "2026-12-16@13:00#pre30": {
-      "messageId": 2209,
-      "leadMinutes": 30,
-      "formatVersion": 5,
-      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-16T10:31:04.989Z"
-    },
-    "2026-12-16@13:30#pre30": {
-      "messageId": 2210,
-      "leadMinutes": 29,
-      "formatVersion": 5,
-      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-16T11:01:20.480Z"
-    },
-    "2026-12-16@14:00#pre30": {
-      "messageId": 2211,
-      "leadMinutes": 29,
-      "formatVersion": 5,
-      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-16T11:31:11.530Z"
-    },
-    "2026-12-16@14:30#pre30": {
-      "messageId": 2212,
-      "leadMinutes": 29,
-      "formatVersion": 5,
-      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-16T12:01:26.552Z"
-    },
-    "2026-12-16@15:00#pre30": {
-      "messageId": 2218,
-      "leadMinutes": 29,
-      "formatVersion": 5,
-      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-16T12:31:17.878Z"
-    },
-    "2026-12-16@16:30#pre30": {
-      "messageId": 2219,
-      "leadMinutes": 29,
-      "formatVersion": 5,
-      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-16T14:01:22.613Z"
-    },
-    "2026-12-16@17:00#pre30": {
-      "claimed": true,
-      "formatVersion": 5,
-      "recoveredAt": "2026-12-16T14:35:36.638Z"
-    },
-    "2026-12-16@17:30#pre30": {
-      "messageId": 2220,
-      "leadMinutes": 29,
-      "formatVersion": 5,
-      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-16T15:01:31.283Z"
-    },
-    "2026-12-16@20:00#pre30": {
-      "messageId": 2221,
-      "leadMinutes": 15,
-      "formatVersion": 6,
-      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-16T17:31:11.033Z",
-      "combinedCorrectionHash": "0dab64321ea6ef1a808d823a24b39db34e865fd6909d3e78a33f6cf18787a751",
-      "combinedBaseText": "⚠️ <b>Коригування графіка на 20:00</b>\n🔔 До планового часу: 15 хв\n📆 Середа, 16.12.2026\n\n🔴 <b>За графіком вимикаємо світло:</b>\n🪫 Підгрупа 5.1\n🪫 Підгрупа 5.2\n\n🟢 <b>За графіком вмикаємо світло:</b>\n🔋 Підгрупа 1.1\n🔋 Підгрупа 1.2\n\n🌑 <b>Залишаються без світла:</b>\n⚫️ Підгрупа 2.1\n⚫️ Підгрупа 2.2\n⚫️ Підгрупа 3.1\n⚫️ Підгрупа 3.2\n⚫️ Підгрупа 4.1\n⚫️ Підгрупа 4.2\n\n🔄 Змінено підгрупи: 4.1, 4.2, 5.1, 5.2, 6.2",
-      "editedAt": "2026-12-16T17:45:58.321Z"
-    },
-    "2026-12-16@20:30#pre30": {
-      "messageId": 2223,
-      "leadMinutes": 29,
-      "formatVersion": 5,
-      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-16T18:01:28.618Z"
-    },
-    "2026-12-16@21:00#pre30": {
-      "messageId": 2224,
-      "leadMinutes": 29,
-      "formatVersion": 5,
-      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-16T18:31:17.321Z"
-    },
-    "2026-12-16@22:00#pre30": {
-      "messageId": 2225,
-      "leadMinutes": 25,
-      "formatVersion": 6,
-      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-16T19:31:08.527Z",
-      "combinedCorrectionHash": "686cc7d93e494e0eb1a08d61200b95071cba41441fbc9182064acacbdaa0d282",
-      "combinedBaseText": "⚠️ <b>Коригування графіка на 22:00</b>\n🔔 До планового часу: 25 хв\n📆 Середа, 16.12.2026\n\n🔄 Раніше заплановане перемикання на цей час скасовано або перенесено.\n\n🌑 <b>Залишаються без світла:</b>\n⚫️ Підгрупа 3.1\n⚫️ Підгрупа 3.2\n⚫️ Підгрупа 4.1\n⚫️ Підгрупа 4.2\n⚫️ Підгрупа 5.1\n⚫️ Підгрупа 5.2\n⚫️ Підгрупа 6.1\n⚫️ Підгрупа 6.2\n\n🔄 Змінено підгрупи: 3.1, 3.2",
-      "editedAt": "2026-12-16T19:35:39.383Z"
-    },
-    "2026-12-16@23:30#pre30": {
-      "messageId": 2233,
-      "leadMinutes": 29,
-      "formatVersion": 5,
-      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-16T21:01:30.097Z"
-    },
     "2026-12-17@00:00#pre30": {
       "messageId": 2234,
       "leadMinutes": 29,
@@ -745,160 +553,6 @@
     15
   ],
   "scheduleSnapshots": {
-    "2026-12-11": {
-      "1.1": [
-        [
-          0,
-          30
-        ],
-        [
-          390,
-          720
-        ],
-        [
-          1140,
-          1320
-        ]
-      ],
-      "1.2": [
-        [
-          0,
-          30
-        ],
-        [
-          480,
-          750
-        ],
-        [
-          1050,
-          1290
-        ]
-      ],
-      "2.1": [
-        [
-          0,
-          30
-        ],
-        [
-          480,
-          750
-        ],
-        [
-          1050,
-          1320
-        ]
-      ],
-      "2.2": [
-        [
-          0,
-          30
-        ],
-        [
-          510,
-          870
-        ],
-        [
-          1140,
-          1380
-        ]
-      ],
-      "3.1": [
-        [
-          0,
-          60
-        ],
-        [
-          600,
-          990
-        ],
-        [
-          1290,
-          1440
-        ]
-      ],
-      "3.2": [
-        [
-          0,
-          30
-        ],
-        [
-          660,
-          990
-        ],
-        [
-          1290,
-          1440
-        ]
-      ],
-      "4.1": [
-        [
-          0,
-          270
-        ],
-        [
-          720,
-          1080
-        ]
-      ],
-      "4.2": [
-        [
-          0,
-          270
-        ],
-        [
-          720,
-          1080
-        ],
-        [
-          1350,
-          1440
-        ]
-      ],
-      "5.1": [
-        [
-          360,
-          510
-        ],
-        [
-          960,
-          1170
-        ]
-      ],
-      "5.2": [
-        [
-          360,
-          690
-        ],
-        [
-          960,
-          1170
-        ]
-      ],
-      "6.1": [
-        [
-          240,
-          510
-        ],
-        [
-          960,
-          1230
-        ]
-      ],
-      "6.2": [
-        [
-          240,
-          270
-        ],
-        [
-          360,
-          540
-        ],
-        [
-          840,
-          1080
-        ]
-      ]
-    },
     "2026-12-12": {
       "1.1": [
         [
@@ -2168,75 +1822,6 @@
     "formatVersion": 2
   },
   "corrections": {
-    "2026-12-11@480": {
-      "messageId": 1924,
-      "hash": "0a5d03e222a7863dee22d06d80e3af86e851ed05ed8d1915f2f4abd020b53027",
-      "updatedAt": "2026-12-10T20:51:07.706Z"
-    },
-    "2026-12-11@30": {
-      "messageId": 1929,
-      "hash": "fa5b3082a79d34dbc8dcab9a6757cab2a788e5ea1f25fdc0b8f473b1f210922d",
-      "updatedAt": "2026-12-10T22:31:10.937Z"
-    },
-    "2026-12-11@60": {
-      "messageId": 1931,
-      "hash": "086ec6205aaac09b874cfdc1395b91fa9c38c78773d6e619ed3ab33e07a70a60",
-      "updatedAt": "2026-12-10T23:10:56.374Z"
-    },
-    "2026-12-11@270": {
-      "messageId": 1935,
-      "hash": "a6097f25a424932fd76d7e9415a20940e6873c8256479846b1a65cd7f64609f8",
-      "updatedAt": "2026-12-11T02:35:42.159Z"
-    },
-    "2026-12-11@450": {
-      "messageId": 1938,
-      "hash": "81eeb7457255652d2443028a5874f1750295431e14742374fb27b4005e9becc0",
-      "updatedAt": "2026-12-11T04:40:55.873Z"
-    },
-    "2026-12-11@750": {
-      "messageId": 1946,
-      "hash": "532d960f8ba9ab2f5e3ea25ae2146f621909dce85ae6b0b2661fadf918469fd3",
-      "combined": true,
-      "updatedAt": "2026-12-11T10:05:44.408Z"
-    },
-    "2026-12-11@900": {
-      "messageId": 1950,
-      "hash": "155d9e7031f7a309d784a5d2b3e8cd81b004f6a345d895b739648daf21f3107c",
-      "combined": true,
-      "updatedAt": "2026-12-11T12:45:54.736Z"
-    },
-    "2026-12-11@990": {
-      "messageId": 1954,
-      "hash": "5e711fa7a2495f0dbc0a2aaf998e1eff9643a769bbab3e9aa2a254a103d95c70",
-      "updatedAt": "2026-12-11T13:50:55.895Z"
-    },
-    "2026-12-11@1020": {
-      "messageId": 1956,
-      "hash": "9b0178a854ff411049ebbe7f726a36ee876f6d98fa1c62b9d6775986929b0297",
-      "combined": true,
-      "updatedAt": "2026-12-11T14:50:51.510Z"
-    },
-    "2026-12-11@1080": {
-      "messageId": 1963,
-      "hash": "242d69b1f1bdf0ad6cf49fb06ee7c861ce833be70660f30b4f1b90750cf4a504",
-      "updatedAt": "2026-12-11T15:55:39.470Z"
-    },
-    "2026-12-11@1260": {
-      "messageId": 1969,
-      "hash": "b1d57f6d61a4acb4661271239742c5e7004dfccb0079a264d3f1d4fe87a86ce1",
-      "updatedAt": "2026-12-11T18:55:40.088Z"
-    },
-    "2026-12-11@1290": {
-      "messageId": 1970,
-      "hash": "5f213606690f4c489e65acee8c3c53bb03abf078b321d62a7555a4632a9a71ed",
-      "combined": true,
-      "updatedAt": "2026-12-11T19:20:51.002Z"
-    },
-    "2026-12-11@1320": {
-      "messageId": 1974,
-      "hash": "b65c6995ce3f6c9a8bc0c56e21c07f659273bb842725388b83df9965ddad1018",
-      "updatedAt": "2026-12-11T19:55:46.050Z"
-    },
     "2026-12-12@90": {
       "messageId": 1979,
       "hash": "34b2d3636a63ad01764f7dfee5d31d0c519f62ee112e8af6d13176919fe94387",
@@ -2826,160 +2411,6 @@
     }
   },
   "confirmedSchedules": {
-    "2026-12-11": {
-      "1.1": [
-        [
-          0,
-          30
-        ],
-        [
-          390,
-          720
-        ],
-        [
-          1140,
-          1320
-        ]
-      ],
-      "1.2": [
-        [
-          0,
-          30
-        ],
-        [
-          480,
-          750
-        ],
-        [
-          1050,
-          1290
-        ]
-      ],
-      "2.1": [
-        [
-          0,
-          30
-        ],
-        [
-          480,
-          750
-        ],
-        [
-          1050,
-          1320
-        ]
-      ],
-      "2.2": [
-        [
-          0,
-          30
-        ],
-        [
-          510,
-          870
-        ],
-        [
-          1140,
-          1380
-        ]
-      ],
-      "3.1": [
-        [
-          0,
-          60
-        ],
-        [
-          600,
-          990
-        ],
-        [
-          1290,
-          1440
-        ]
-      ],
-      "3.2": [
-        [
-          0,
-          30
-        ],
-        [
-          660,
-          990
-        ],
-        [
-          1290,
-          1440
-        ]
-      ],
-      "4.1": [
-        [
-          0,
-          270
-        ],
-        [
-          720,
-          1080
-        ]
-      ],
-      "4.2": [
-        [
-          0,
-          270
-        ],
-        [
-          720,
-          1080
-        ],
-        [
-          1350,
-          1440
-        ]
-      ],
-      "5.1": [
-        [
-          360,
-          510
-        ],
-        [
-          960,
-          1170
-        ]
-      ],
-      "5.2": [
-        [
-          360,
-          690
-        ],
-        [
-          960,
-          1170
-        ]
-      ],
-      "6.1": [
-        [
-          240,
-          510
-        ],
-        [
-          960,
-          1230
-        ]
-      ],
-      "6.2": [
-        [
-          240,
-          270
-        ],
-        [
-          360,
-          540
-        ],
-        [
-          840,
-          1080
-        ]
-      ]
-    },
     "2026-12-12": {
       "1.1": [
         [
@@ -4230,10 +3661,6 @@
     }
   },
   "dailyRevisions": {
-    "2026-12-11": {
-      "hash": "4cda160ee5e335f6064310803b758efed05dfae1ccb9345bd0db0dd10d928e01",
-      "revision": 14
-    },
     "2026-12-12": {
       "hash": "32cefd60a9ea7777c639281744d22a3363ae2dfceb83fdbbc704d050c6d09d32",
       "revision": 24
@@ -4269,12 +3696,12 @@
   },
   "pinnedGraphic": {
     "messageId": 31,
-    "date": "2026-12-18",
-    "hash": "7fa76ff1581d8d7ddfcd657f72dec34210d84c82b53297deba8f56a86d23b93b",
+    "date": "2026-12-19",
+    "hash": "cea9bc736506534c49f6976eefec48a458af39ced2ee85feac83ac4409c5f845",
     "formatVersion": 1,
     "pinned": true,
     "publishedAt": "2026-10-16T22:38:16.079Z",
     "pinnedAt": "2026-10-16T22:38:16.257Z",
-    "editedAt": "2026-12-18T21:40:50.929Z"
+    "editedAt": "2026-12-18T22:01:13.938Z"
   }
 }
