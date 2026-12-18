@@ -656,6 +656,11 @@
       "publishedAt": "2026-12-18T12:31:10.150Z",
       "correctedHash": "d29eaeb8e9a68f1b66e32d98f11ca23d9747418d0fdf3699d8d07ea5bd92e9c0",
       "editedAt": "2026-12-18T13:25:43.748Z"
+    },
+    "2026-12-18@16:00#pre30": {
+      "claimed": true,
+      "formatVersion": 5,
+      "recoveredAt": "2026-12-18T13:35:42.042Z"
     }
   },
   "cleanedDuplicatePosts": [
