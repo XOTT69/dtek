@@ -709,6 +709,13 @@
       "combinedCorrectionHash": "8f7bc652204af84d85fc2db95e700e2753329595d3effff792c9157c0a62c43a",
       "combinedBaseText": "⚠️ <b>Коригування графіка на 22:00</b>\n🔔 До планового часу: 20 хв\n📆 Субота, 19.12.2026\n\n🔴 <b>За графіком вимикаємо світло:</b>\n🪫 Підгрупа 5.1\n🪫 Підгрупа 5.2\n\n🌑 <b>Залишаються без світла:</b>\n⚫️ Підгрупа 3.2\n⚫️ Підгрупа 4.1\n\n🔄 Змінено підгрупи: 4.2, 6.2",
       "editedAt": "2026-12-19T19:40:53.147Z"
+    },
+    "2026-12-19@22:30#pre30": {
+      "messageId": 2418,
+      "leadMinutes": 29,
+      "formatVersion": 5,
+      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
+      "publishedAt": "2026-12-19T20:01:18.882Z"
     }
   },
   "cleanedDuplicatePosts": [
