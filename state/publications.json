@@ -120,13 +120,13 @@
       "publishedAt": "2026-12-18T21:40:55.065Z"
     },
     "2026-12-19/сьогодні/all": {
-      "hash": "513dc3e300b7cb2337fbcdf9d671471723150bb766c98358136ca862747beed4",
-      "messageId": 2393,
-      "revision": 16,
+      "hash": "0acb8d45022736a1a9a07b02bbeee946fe6c48f793a6121e55c937952ebcc40e",
+      "messageId": 2396,
+      "revision": 17,
       "formatVersion": 7,
       "headingState": "updated",
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-19T13:25:43.902Z"
+      "publishedAt": "2026-12-19T13:40:51.063Z"
     }
   },
   "events": {
@@ -1817,7 +1817,7 @@
           750
         ],
         [
-          1110,
+          1140,
           1320
         ]
       ],
@@ -2406,6 +2406,11 @@
       "messageId": 2394,
       "hash": "a881def29e8e3dc5f787b0cb21c9ab194d6d49ba86f45b937c08f17a5049b100",
       "updatedAt": "2026-12-19T13:25:45.337Z"
+    },
+    "2026-12-19@1110": {
+      "messageId": 2397,
+      "hash": "ee24b9075be8bfe4368d3c00867bb4c33205612680e16958e2e399f8ddb4c26d",
+      "updatedAt": "2026-12-19T13:40:52.348Z"
     }
   },
   "announcements": {
@@ -3680,7 +3685,7 @@
           750
         ],
         [
-          1110,
+          1140,
           1320
         ]
       ],
@@ -3766,18 +3771,18 @@
       "revision": 24
     },
     "2026-12-19": {
-      "hash": "824abb4f221fb966a029cfd4536ec179f6002fc1cb1d2d6d4244109992d2d429",
-      "revision": 16
+      "hash": "040e8f12e92c09961415764287c27dd700ff028d50ab9cac430693be48b57f95",
+      "revision": 17
     }
   },
   "pinnedGraphic": {
     "messageId": 31,
     "date": "2026-12-19",
-    "hash": "16df9030700f942736f2ad23870e944b62f5ddedafe6612a08b5f532d577aff5",
+    "hash": "166e253864afa8f371da6ad79f9d5171a22a635b16eda86a0af89f53e1fd1d8f",
     "formatVersion": 1,
     "pinned": true,
     "publishedAt": "2026-10-16T22:38:16.079Z",
     "pinnedAt": "2026-10-16T22:38:16.257Z",
-    "editedAt": "2026-12-19T13:25:42.476Z"
+    "editedAt": "2026-12-19T13:40:49.634Z"
   }
 }
