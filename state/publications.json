@@ -120,13 +120,13 @@
       "publishedAt": "2026-12-19T19:50:52.810Z"
     },
     "2026-12-20/сьогодні/all": {
-      "hash": "bd65fa72d3c543df0c81b697b47d63d163cac1c0ea62fd5b1d3c6e4a1024c0ce",
-      "messageId": 2437,
-      "revision": 9,
+      "hash": "8a6bf4205345fbad3fab1eff289223733f34d742330f20d5e4310879fc616c18",
+      "messageId": 2438,
+      "revision": 10,
       "formatVersion": 7,
       "headingState": "updated",
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-20T08:20:50.873Z"
+      "publishedAt": "2026-12-20T08:25:43.258Z"
     }
   },
   "events": {
@@ -559,7 +559,8 @@
       "combinedCorrectionHash": "e3076da373a7bacf00046da1850063ac2c7fb906b094013b663972a60cab9cd2",
       "combinedBaseText": "⚠️ <b>Коригування графіка на 10:30</b>\n🔔 До планового часу: 10 хв\n📆 Неділя, 20.12.2026\n\n🔄 Раніше заплановане перемикання на цей час скасовано або перенесено.\n\n🌑 <b>Залишаються без світла:</b>\n⚫️ Підгрупа 5.2\n⚫️ Підгрупа 6.1\n\n🔄 Змінено підгрупи: 5.1",
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "editedAt": "2026-12-20T08:20:52.096Z"
+      "editedAt": "2026-12-20T08:25:43.396Z",
+      "correctedHash": "e24aabf2423248f3ec9a161e49facd8a6c30677342c7e383e1660c333d326cb9"
     }
   },
   "cleanedDuplicatePosts": [
@@ -1692,6 +1693,10 @@
         ]
       ],
       "5.1": [
+        [
+          630,
+          750
+        ],
         [
           1200,
           1380
@@ -3457,6 +3462,10 @@
       ],
       "5.1": [
         [
+          630,
+          750
+        ],
+        [
           1200,
           1380
         ]
@@ -3519,18 +3528,18 @@
       "revision": 22
     },
     "2026-12-20": {
-      "hash": "a91c178f3e78e1262b707215351bec5b4ff726189c5649ce44cbbee3221640d0",
-      "revision": 9
+      "hash": "d96b4bf7566d0982b6ead55e95f0c56d19910c50784d3c04056172e5d4f01c05",
+      "revision": 10
     }
   },
   "pinnedGraphic": {
     "messageId": 31,
     "date": "2026-12-20",
-    "hash": "22a7d6ad67517d13605a60d716c9bbe97c26154ab71b06fbc5c1898a5de66fe3",
+    "hash": "012b62c755aab69a62691473fd195639ffb12b389f88bfa46719a165fb5b8fe6",
     "formatVersion": 1,
     "pinned": true,
     "publishedAt": "2026-10-16T22:38:16.079Z",
     "pinnedAt": "2026-10-16T22:38:16.257Z",
-    "editedAt": "2026-12-20T08:20:49.470Z"
+    "editedAt": "2026-12-20T08:25:41.866Z"
   }
 }
