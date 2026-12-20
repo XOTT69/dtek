@@ -591,6 +591,11 @@
       "formatVersion": 5,
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
       "publishedAt": "2026-12-20T13:02:11.285Z"
+    },
+    "2026-12-20@16:00#pre30": {
+      "claimed": true,
+      "formatVersion": 5,
+      "recoveredAt": "2026-12-20T13:35:41.618Z"
     }
   },
   "cleanedDuplicatePosts": [
