@@ -491,6 +491,13 @@
       "combinedCorrectionHash": "a978283d4d0782bd40aaf1346a8128cfc35c2c795a5121a71f7badb3cd1910b2",
       "combinedBaseText": "⚠️ <b>Коригування графіка на 06:00</b>\n🔔 До планового часу: 15 хв\n📆 Понеділок, 21.12.2026\n\n🔄 Раніше заплановане перемикання на цей час скасовано або перенесено.\n\n🔄 Змінено підгрупи: 1.2, 3.1, 5.1, 5.2, 6.1, 6.2",
       "editedAt": "2026-12-21T03:45:54.083Z"
+    },
+    "2026-12-21@06:30#pre30": {
+      "messageId": 2460,
+      "leadMinutes": 29,
+      "formatVersion": 5,
+      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
+      "publishedAt": "2026-12-21T04:01:28.128Z"
     }
   },
   "cleanedDuplicatePosts": [
