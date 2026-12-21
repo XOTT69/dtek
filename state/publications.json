@@ -120,13 +120,13 @@
       "publishedAt": "2026-12-20T18:01:41.884Z"
     },
     "2026-12-21/сьогодні/all": {
-      "hash": "7e46cb795f96395f4e684c2abe32fadc6ed10d313da7ab113d9bbfa5c62b2406",
-      "messageId": 2473,
-      "revision": 5,
+      "hash": "df60b1213df3bc6caefc390aa75a9317aec25c57f7bdf87688189d8a62023f08",
+      "messageId": 2477,
+      "revision": 6,
       "formatVersion": 7,
       "headingState": "updated",
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-21T13:31:15.258Z"
+      "publishedAt": "2026-12-21T14:40:53.290Z"
     }
   },
   "events": {
@@ -586,14 +586,18 @@
       "leadMinutes": 29,
       "formatVersion": 5,
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-21T14:01:21.156Z"
+      "publishedAt": "2026-12-21T14:01:21.156Z",
+      "correctedHash": "cbdb14f258c8661acd0b991d3d92182c4dc1c6522ccbbc2460d9e5a5e83255d7",
+      "editedAt": "2026-12-21T14:40:53.477Z"
     },
     "2026-12-21@17:00#pre30": {
       "messageId": 2476,
       "leadMinutes": 29,
       "formatVersion": 5,
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-21T14:31:16.584Z"
+      "publishedAt": "2026-12-21T14:31:16.584Z",
+      "correctedHash": "d9bfbd32c17dad7084999bb220b777516e239559b652183b6c4600b664576402",
+      "editedAt": "2026-12-21T14:40:53.644Z"
     }
   },
   "cleanedDuplicatePosts": [
@@ -1678,7 +1682,7 @@
       "3.2": [
         [
           840,
-          1200
+          1080
         ],
         [
           1380,
@@ -1688,7 +1692,7 @@
       "4.1": [
         [
           840,
-          1200
+          1080
         ],
         [
           1380,
@@ -1717,14 +1721,14 @@
           780
         ],
         [
-          990,
+          1050,
           1200
         ]
       ],
       "6.1": [
         [
           930,
-          1320
+          1260
         ]
       ],
       "6.2": [
@@ -1733,8 +1737,8 @@
           630
         ],
         [
-          990,
-          1260
+          1050,
+          1320
         ]
       ]
     }
@@ -2218,6 +2222,11 @@
       "hash": "c552be5f98f6faa6f0f6de158e2304bd60fed5c6c548773e8210c361b278676e",
       "combined": true,
       "updatedAt": "2026-12-21T13:31:18.147Z"
+    },
+    "2026-12-21@1050": {
+      "messageId": 2478,
+      "hash": "17ee98cfe1df827b6c81ecc8bceba17d87756054e314ee672a429f70c2e8abbc",
+      "updatedAt": "2026-12-21T14:40:55.123Z"
     }
   },
   "announcements": {
@@ -3411,7 +3420,7 @@
       "3.2": [
         [
           840,
-          1200
+          1080
         ],
         [
           1380,
@@ -3421,7 +3430,7 @@
       "4.1": [
         [
           840,
-          1200
+          1080
         ],
         [
           1380,
@@ -3450,14 +3459,14 @@
           780
         ],
         [
-          990,
+          1050,
           1200
         ]
       ],
       "6.1": [
         [
           930,
-          1320
+          1260
         ]
       ],
       "6.2": [
@@ -3466,8 +3475,8 @@
           630
         ],
         [
-          990,
-          1260
+          1050,
+          1320
         ]
       ]
     }
@@ -3502,18 +3511,18 @@
       "revision": 12
     },
     "2026-12-21": {
-      "hash": "729af4e9542d11c151581434f60ea78c5e6a11519ac74590696b2bae4bf56f11",
-      "revision": 5
+      "hash": "fd092f0d4b6474f1be0afbd442baa93833fd13161d5ea70ad77e7ee6d6b494fa",
+      "revision": 6
     }
   },
   "pinnedGraphic": {
     "messageId": 31,
     "date": "2026-12-21",
-    "hash": "be88b9556ad4ebdd226877b525747ad143aa5382b9154a8b6acdc9c0e7a9bd6f",
+    "hash": "5ef5a07757a762a958655fc8ba05ff121fab8bcfb93a3e330acecf04bb2412fe",
     "formatVersion": 1,
     "pinned": true,
     "publishedAt": "2026-10-16T22:38:16.079Z",
     "pinnedAt": "2026-10-16T22:38:16.257Z",
-    "editedAt": "2026-12-21T13:31:13.729Z"
+    "editedAt": "2026-12-21T14:40:51.900Z"
   }
 }
