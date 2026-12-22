@@ -133,8 +133,9 @@
       "revision": 14,
       "formatVersion": 7,
       "headingState": "updated",
-      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-22T20:35:47.118Z"
+      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бориспільський\",\"Броварський\"]}",
+      "publishedAt": "2026-12-22T20:35:47.118Z",
+      "emergencyEditedAt": "2026-12-22T21:41:05.031Z"
     },
     "2026-12-23/завтра/all": {
       "hash": "802ea7d4581f1fabec1bfc2cf5a01120d7b96201b6b8f5697468ee7d0361df43",
@@ -695,8 +696,9 @@
       "messageId": 2539,
       "leadMinutes": 29,
       "formatVersion": 5,
-      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бучанський\",\"Обухівський\"]}",
-      "publishedAt": "2026-12-22T21:31:06.330Z"
+      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бориспільський\",\"Броварський\"]}",
+      "publishedAt": "2026-12-22T21:31:06.330Z",
+      "emergencyEditedAt": "2026-12-22T21:41:05.031Z"
     }
   },
   "cleanedDuplicatePosts": [
@@ -1918,17 +1920,17 @@
       "kind": "екстрені",
       "scope": "districts",
       "districts": [
-        "Бучанський",
-        "Обухівський"
+        "Бориспільський",
+        "Броварський"
       ],
-      "sourceUrl": "https://t.me/dtek_ua/4950"
+      "sourceUrl": "https://t.me/dtek_ua/4988"
     },
-    "lastId": 4950,
-    "lastSignature": "9674a3761d79841218fe5936a289c8222b0c48962ff5bb246cc58cebb18707f5",
-    "lastSourceUrl": "https://t.me/dtek_ua/4950",
-    "lastObservedAt": "2026-12-12T09:01:12.884Z",
-    "lastSourcePublishedAt": "2026-12-12T08:57:34.000Z",
-    "messageId": 2002,
+    "lastId": 4988,
+    "lastSignature": "063214383557971b12ab38b4a0f8a002bb3a473a6850cfc4e45cfadabe8f0850",
+    "lastSourceUrl": "https://t.me/dtek_ua/4988",
+    "lastObservedAt": "2026-12-22T21:41:05.031Z",
+    "lastSourcePublishedAt": "2026-12-22T21:40:42.000Z",
+    "messageId": 2540,
     "formatVersion": 2
   },
   "corrections": {
@@ -3815,11 +3817,11 @@
   "pinnedGraphic": {
     "messageId": 31,
     "date": "2026-12-22",
-    "hash": "5a3eee3a9e1b44a467ec5637348745bf57bafbee0b482607fa5dc9f0298abdd5",
+    "hash": "ca448885d9826b1b51619d5b7ac03c5a7c6217bec6d79725227aa02d87f2b057",
     "formatVersion": 1,
     "pinned": true,
     "publishedAt": "2026-10-16T22:38:16.079Z",
     "pinnedAt": "2026-10-16T22:38:16.257Z",
-    "editedAt": "2026-12-22T20:35:45.584Z"
+    "editedAt": "2026-12-22T21:41:08.559Z"
   }
 }
