@@ -553,6 +553,13 @@
       "publishedAt": "2026-12-23T03:31:10.791Z",
       "correctedHash": "705a2eeb998f55f631c74236508326dc3f969645ab9de45f9c3b4aea2115eba2",
       "editedAt": "2026-12-23T03:55:44.010Z"
+    },
+    "2026-12-23@06:30#pre30": {
+      "messageId": 2549,
+      "leadMinutes": 29,
+      "formatVersion": 5,
+      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бориспільський\",\"Броварський\"]}",
+      "publishedAt": "2026-12-23T04:01:22.359Z"
     }
   },
   "cleanedDuplicatePosts": [
