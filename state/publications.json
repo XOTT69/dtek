@@ -528,6 +528,11 @@
       "formatVersion": 5,
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бориспільський\",\"Броварський\"]}",
       "publishedAt": "2026-12-24T05:31:07.668Z"
+    },
+    "2026-12-24@08:30#pre30": {
+      "claimed": true,
+      "formatVersion": 5,
+      "recoveredAt": "2026-12-24T06:05:56.294Z"
     }
   },
   "cleanedDuplicatePosts": [
