@@ -134,8 +134,9 @@
       "revision": 3,
       "formatVersion": 7,
       "headingState": "updated",
-      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бориспільський\",\"Броварський\"]}",
-      "publishedAt": "2026-12-24T11:55:40.218Z"
+      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[]}",
+      "publishedAt": "2026-12-24T11:55:40.218Z",
+      "emergencyEditedAt": "2026-12-24T12:50:45.581Z"
     }
   },
   "events": {
@@ -580,8 +581,9 @@
       "messageId": 2589,
       "leadMinutes": 29,
       "formatVersion": 5,
-      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бориспільський\",\"Броварський\"]}",
-      "publishedAt": "2026-12-24T12:31:26.082Z"
+      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[]}",
+      "publishedAt": "2026-12-24T12:31:26.082Z",
+      "emergencyEditedAt": "2026-12-24T12:50:45.581Z"
     }
   },
   "cleanedDuplicatePosts": [
@@ -1627,19 +1629,16 @@
     "status": {
       "active": true,
       "kind": "екстрені",
-      "scope": "districts",
-      "districts": [
-        "Бориспільський",
-        "Броварський"
-      ],
-      "sourceUrl": "https://t.me/dtek_ua/4988"
+      "scope": "oblast-unspecified",
+      "districts": [],
+      "sourceUrl": "https://t.me/dtek_ua/4992"
     },
-    "lastId": 4988,
-    "lastSignature": "063214383557971b12ab38b4a0f8a002bb3a473a6850cfc4e45cfadabe8f0850",
-    "lastSourceUrl": "https://t.me/dtek_ua/4988",
-    "lastObservedAt": "2026-12-22T21:41:05.031Z",
-    "lastSourcePublishedAt": "2026-12-22T21:40:42.000Z",
-    "messageId": 2540,
+    "lastId": 4992,
+    "lastSignature": "1964876e888bcf0c131baa6fd08555bac44edaab9bd7c5dd88ce06154df3525e",
+    "lastSourceUrl": "https://t.me/dtek_ua/4992",
+    "lastObservedAt": "2026-12-24T12:50:45.581Z",
+    "lastSourcePublishedAt": "2026-12-24T12:48:55.000Z",
+    "messageId": 2590,
     "formatVersion": 2
   },
   "corrections": {
@@ -3240,11 +3239,11 @@
   "pinnedGraphic": {
     "messageId": 31,
     "date": "2026-12-24",
-    "hash": "dd18087671506624199fc35aa6d7831ef84bf37ca57a53cc853669f4f74809a6",
+    "hash": "dfd071a92820f60b27cce35271b499ba0e9cd6f2dc66cc2875f5ac414a7add9b",
     "formatVersion": 1,
     "pinned": true,
     "publishedAt": "2026-10-16T22:38:16.079Z",
     "pinnedAt": "2026-10-16T22:38:16.257Z",
-    "editedAt": "2026-12-24T11:55:38.814Z"
+    "editedAt": "2026-12-24T12:50:52.664Z"
   }
 }
