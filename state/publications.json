@@ -568,6 +568,13 @@
       "claimed": true,
       "formatVersion": 5,
       "recoveredAt": "2026-12-24T11:35:47.345Z"
+    },
+    "2026-12-24@14:30#pre30": {
+      "messageId": 2588,
+      "leadMinutes": 29,
+      "formatVersion": 5,
+      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[\"Бориспільський\",\"Броварський\"]}",
+      "publishedAt": "2026-12-24T12:01:43.297Z"
     }
   },
   "cleanedDuplicatePosts": [
