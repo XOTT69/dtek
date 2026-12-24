@@ -598,6 +598,13 @@
       "formatVersion": 5,
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[]}",
       "publishedAt": "2026-12-24T15:01:21.924Z"
+    },
+    "2026-12-24@18:00#pre30": {
+      "messageId": 2593,
+      "leadMinutes": 29,
+      "formatVersion": 5,
+      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[]}",
+      "publishedAt": "2026-12-24T15:31:08.586Z"
     }
   },
   "cleanedDuplicatePosts": [
