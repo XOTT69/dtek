@@ -558,6 +558,13 @@
       "claimed": true,
       "formatVersion": 5,
       "recoveredAt": "2026-12-25T06:35:41.542Z"
+    },
+    "2026-12-25@10:30#pre30": {
+      "messageId": 2617,
+      "leadMinutes": 29,
+      "formatVersion": 5,
+      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[]}",
+      "publishedAt": "2026-12-25T08:01:18.919Z"
     }
   },
   "cleanedDuplicatePosts": [
