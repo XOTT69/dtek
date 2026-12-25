@@ -553,6 +553,11 @@
       "formatVersion": 5,
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[]}",
       "publishedAt": "2026-12-25T06:01:18.498Z"
+    },
+    "2026-12-25@09:00#pre30": {
+      "claimed": true,
+      "formatVersion": 5,
+      "recoveredAt": "2026-12-25T06:35:41.542Z"
     }
   },
   "cleanedDuplicatePosts": [
