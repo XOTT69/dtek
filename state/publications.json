@@ -619,6 +619,13 @@
       "publishedAt": "2026-12-26T11:01:29.580Z",
       "correctedHash": "48e73b7c78723ef42d512e54bf45dd23620702c6a51bf5b0054410d0ff7988fb",
       "editedAt": "2026-12-26T11:31:11.113Z"
+    },
+    "2026-12-26@14:30#pre30": {
+      "messageId": 2654,
+      "leadMinutes": 29,
+      "formatVersion": 5,
+      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[]}",
+      "publishedAt": "2026-12-26T12:01:20.589Z"
     }
   },
   "cleanedDuplicatePosts": [
