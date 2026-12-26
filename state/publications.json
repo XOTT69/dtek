@@ -640,6 +640,13 @@
       "formatVersion": 5,
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[]}",
       "publishedAt": "2026-12-26T13:01:19.065Z"
+    },
+    "2026-12-26@16:00#pre30": {
+      "messageId": 2657,
+      "leadMinutes": 29,
+      "formatVersion": 5,
+      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[]}",
+      "publishedAt": "2026-12-26T13:31:06.987Z"
     }
   },
   "cleanedDuplicatePosts": [
