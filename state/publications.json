@@ -541,6 +541,13 @@
       "claimed": true,
       "formatVersion": 5,
       "recoveredAt": "2026-12-25T23:05:41.220Z"
+    },
+    "2026-12-26@04:30#pre30": {
+      "messageId": 2639,
+      "leadMinutes": 29,
+      "formatVersion": 5,
+      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[]}",
+      "publishedAt": "2026-12-26T02:01:19.409Z"
     }
   },
   "cleanedDuplicatePosts": [
