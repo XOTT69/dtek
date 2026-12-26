@@ -129,13 +129,13 @@
       "publishedAt": "2026-12-26T20:05:41.280Z"
     },
     "2026-12-27/сьогодні/all": {
-      "hash": "98d3d9b5727e72ac5d5c3cc35f8a1cb57174dedd8578420b621e98266a09510b",
-      "messageId": 2675,
-      "revision": 0,
+      "hash": "17fa2579c953b2753290f88122a5ada83058d4f71c151b2870dcbd75fbeac329",
+      "messageId": 2676,
+      "revision": 1,
       "formatVersion": 7,
-      "headingState": "initial",
+      "headingState": "updated",
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[]}",
-      "publishedAt": "2026-12-26T22:01:17.722Z"
+      "publishedAt": "2026-12-26T23:01:23.612Z"
     }
   },
   "events": {
@@ -527,6 +527,15 @@
       "formatVersion": 5,
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[]}",
       "publishedAt": "2026-12-26T21:31:05.717Z"
+    },
+    "2026-12-27@01:30#pre30": {
+      "messageId": 2677,
+      "leadMinutes": 29,
+      "formatVersion": 6,
+      "combinedCorrectionHash": "ff78e03678483035e1e30506189277b0bdb2d36f52bef01d7bb04f9f943423d8",
+      "combinedBaseText": "⚠️ <b>Коригування графіка на 01:30</b>\n🔔 До планового часу: 29 хв\n📆 Неділя, 27.12.2026\n\n🔴 <b>За графіком вимикаємо світло:</b>\n🪫 Підгрупа 2.1\n🪫 Підгрупа 2.2\n\n🌑 <b>Залишаються без світла:</b>\n⚫️ Підгрупа 5.1\n⚫️ Підгрупа 6.2\n\n🔄 Змінено підгрупи: 1.1, 6.1",
+      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[]}",
+      "editedAt": "2026-12-26T23:01:26.360Z"
     }
   },
   "cleanedDuplicatePosts": [
@@ -1472,7 +1481,7 @@
     "2026-12-27": {
       "1.1": [
         [
-          90,
+          300,
           510
         ],
         [
@@ -1593,7 +1602,7 @@
       "6.1": [
         [
           0,
-          120
+          30
         ],
         [
           480,
@@ -1864,6 +1873,12 @@
       "hash": "76e0f97f006bccd352d6bca18fc68a015327bef656856b8b367d5baf34cad24e",
       "combined": true,
       "updatedAt": "2026-12-26T19:01:29.644Z"
+    },
+    "2026-12-27@90": {
+      "messageId": 2677,
+      "hash": "ff78e03678483035e1e30506189277b0bdb2d36f52bef01d7bb04f9f943423d8",
+      "combined": true,
+      "updatedAt": "2026-12-26T23:01:26.360Z"
     }
   },
   "announcements": {
@@ -2918,7 +2933,7 @@
     "2026-12-27": {
       "1.1": [
         [
-          90,
+          300,
           510
         ],
         [
@@ -3039,7 +3054,7 @@
       "6.1": [
         [
           0,
-          120
+          30
         ],
         [
           480,
@@ -3096,8 +3111,8 @@
       "revision": 9
     },
     "2026-12-27": {
-      "hash": "b1c180e44ecee0b571885dcf4b682ac7f5643cbd9c4e3bf14fd9e5b2ccfea10b",
-      "revision": 0
+      "hash": "4d7a7097d4f4f5e62c1362251d8be0c9ef95baf067efdf2e91ef4dae5892f183",
+      "revision": 1
     }
   },
   "pinnedGraphic": {
