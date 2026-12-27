@@ -537,6 +537,13 @@
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[]}",
       "editedAt": "2026-12-26T23:25:41.270Z",
       "correctedHash": "ebcd6f270f9ebdfb739a0bbadde35feebbe8bfa8b973497c68eb5caa7fd7deaa"
+    },
+    "2026-12-27@06:00#pre30": {
+      "messageId": 2681,
+      "leadMinutes": 29,
+      "formatVersion": 5,
+      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[]}",
+      "publishedAt": "2026-12-27T03:31:07.790Z"
     }
   },
   "cleanedDuplicatePosts": [
