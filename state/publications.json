@@ -585,6 +585,13 @@
       "combinedBaseText": "⚠️ <b>Коригування графіка на 12:00</b>\n🔔 До планового часу: 30 хв\n📆 Неділя, 27.12.2026\n\n🔴 <b>За графіком вимикаємо світло:</b>\n🪫 Підгрупа 2.1\n🪫 Підгрупа 2.2\n\n🟢 <b>За графіком вмикаємо світло:</b>\n🔋 Підгрупа 6.1\n🔋 Підгрупа 6.2\n\n🔄 Змінено підгрупи: 1.1, 1.2, 5.1, 5.2, 6.1",
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[]}",
       "editedAt": "2026-12-27T09:31:07.725Z"
+    },
+    "2026-12-27@15:30#pre30": {
+      "messageId": 2701,
+      "leadMinutes": 29,
+      "formatVersion": 5,
+      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[]}",
+      "publishedAt": "2026-12-27T13:01:18.971Z"
     }
   },
   "cleanedDuplicatePosts": [
