@@ -129,13 +129,13 @@
       "publishedAt": "2026-12-26T20:05:41.280Z"
     },
     "2026-12-27/сьогодні/all": {
-      "hash": "a03b9dcc07b47a8662d7f7459ff034ec62e57e9b6f5cd225a6f58cb29b910632",
-      "messageId": 2698,
-      "revision": 12,
+      "hash": "d6d8f7ecde5704f8ed1808cdfab086e3fead5b59bb0047f82a7a5ac900de37c6",
+      "messageId": 2700,
+      "revision": 13,
       "formatVersion": 7,
       "headingState": "updated",
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[]}",
-      "publishedAt": "2026-12-27T11:05:42.523Z"
+      "publishedAt": "2026-12-27T12:20:57.870Z"
     }
   },
   "events": {
@@ -1543,7 +1543,7 @@
       "2.1": [
         [
           720,
-          930
+          960
         ],
         [
           1080,
@@ -1557,7 +1557,7 @@
       "2.2": [
         [
           720,
-          930
+          960
         ],
         [
           1080,
@@ -2998,7 +2998,7 @@
       "2.1": [
         [
           720,
-          930
+          960
         ],
         [
           1080,
@@ -3012,7 +3012,7 @@
       "2.2": [
         [
           720,
-          930
+          960
         ],
         [
           1080,
@@ -3123,18 +3123,18 @@
       "revision": 9
     },
     "2026-12-27": {
-      "hash": "690e19f4af2fbc6492502822b1e8909f23aa938d8cbf9f84b2bffca6ae568cb7",
-      "revision": 12
+      "hash": "0fa5f5bfc8672a9ceeb9027b015d4d14d83ee4be4374e9ec710ee501116abbe7",
+      "revision": 13
     }
   },
   "pinnedGraphic": {
     "messageId": 31,
     "date": "2026-12-27",
-    "hash": "0e0dc18ddf9e7e46244bdea516b73835cc48c0294cda54a1ca419f6c11d8b6f4",
+    "hash": "6497232d340c864e77c424d5e81fbd5d87315ac0d6649c46ebbf1cbcd7d0838b",
     "formatVersion": 1,
     "pinned": true,
     "publishedAt": "2026-10-16T22:38:16.079Z",
     "pinnedAt": "2026-10-16T22:38:16.257Z",
-    "editedAt": "2026-12-27T11:05:40.750Z"
+    "editedAt": "2026-12-27T12:20:56.323Z"
   }
 }
