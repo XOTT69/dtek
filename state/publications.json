@@ -539,6 +539,13 @@
       "formatVersion": 5,
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[]}",
       "publishedAt": "2026-12-28T08:01:25.986Z"
+    },
+    "2026-12-28@11:00#pre30": {
+      "messageId": 2738,
+      "leadMinutes": 29,
+      "formatVersion": 5,
+      "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[]}",
+      "publishedAt": "2026-12-28T08:31:10.721Z"
     }
   },
   "cleanedDuplicatePosts": [
