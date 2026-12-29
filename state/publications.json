@@ -541,6 +541,11 @@
       "formatVersion": 5,
       "emergencyContextKey": "{\"active\":true,\"kind\":\"екстрені\",\"districts\":[]}",
       "publishedAt": "2026-12-29T14:01:28.867Z"
+    },
+    "2026-12-29@17:00#pre30": {
+      "claimed": true,
+      "formatVersion": 5,
+      "recoveredAt": "2026-12-29T14:35:51.434Z"
     }
   },
   "cleanedDuplicatePosts": [
