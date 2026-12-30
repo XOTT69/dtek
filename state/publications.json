@@ -1822,23 +1822,18 @@
   },
   "emergency": {
     "status": {
-      "active": true,
+      "active": false,
       "kind": "екстрені",
-      "scope": "districts",
-      "districts": [
-        "Бориспільський",
-        "Броварський",
-        "Бучанський",
-        "Вишгородський"
-      ],
-      "sourceUrl": "https://t.me/dtek_ua/5019"
+      "scope": "oblast-unspecified",
+      "districts": [],
+      "sourceUrl": "https://t.me/dtek_ua/5021"
     },
-    "lastId": 5019,
-    "lastSignature": "382e3b85a95730f3d1db3849a44e8139676caa09af718b6e628a108b69b8bbf3",
-    "lastSourceUrl": "https://t.me/dtek_ua/5019",
-    "lastObservedAt": "2026-12-30T16:16:12.541Z",
-    "lastSourcePublishedAt": "2026-12-30T16:10:33.000Z",
-    "messageId": 2787,
+    "lastId": 5021,
+    "lastSignature": "e9f439a8ddcf6e13f15849487659045a88d86fa27851485fc81dc0f027a71d71",
+    "lastSourceUrl": "https://t.me/dtek_ua/5021",
+    "lastObservedAt": "2026-12-30T22:31:13.991Z",
+    "lastSourcePublishedAt": "2026-12-30T22:25:53.000Z",
+    "messageId": 2791,
     "formatVersion": 2
   },
   "corrections": {
