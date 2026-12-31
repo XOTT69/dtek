@@ -120,21 +120,21 @@
       "publishedAt": "2026-12-30T21:20:53.954Z"
     },
     "2026-12-31/сьогодні/all": {
-      "hash": "7b39a4a4e2862d15e9a3587b55a7c06f74f52de6500992b01cd6ba7628a73ba7",
-      "messageId": 2799,
-      "revision": 3,
+      "hash": "0cd9ad456a2f654ee0a427c0cc74ab510417c85a3845a3c3f51fe5e8eda37e9d",
+      "messageId": 2803,
+      "revision": 4,
       "formatVersion": 7,
       "headingState": "updated",
       "emergencyContextKey": "{\"active\":false,\"kind\":\"\",\"districts\":[]}",
-      "publishedAt": "2026-12-31T19:15:52.374Z"
+      "publishedAt": "2026-12-31T20:15:50.006Z"
     },
     "2027-01-01/завтра/all": {
-      "hash": "ee64fe2052a41fc81e500826361fc2b7beeac50b40e7545cc5c918ce8d85566a",
-      "messageId": 2800,
-      "revision": 1,
+      "hash": "829288e323c0a3cd21c3117e4d69c493aeb504b85ef53905d4c1b075bebf62a0",
+      "messageId": 2804,
+      "revision": 2,
       "formatVersion": 7,
       "headingState": "updated",
-      "publishedAt": "2026-12-31T19:15:55.212Z"
+      "publishedAt": "2026-12-31T20:15:53.158Z"
     }
   },
   "events": {
@@ -344,10 +344,13 @@
     },
     "2026-12-31@22:30#pre30": {
       "messageId": 2802,
-      "leadMinutes": 29,
-      "formatVersion": 5,
+      "leadMinutes": 15,
+      "formatVersion": 6,
       "emergencyContextKey": "{\"active\":false,\"kind\":\"\",\"districts\":[]}",
-      "publishedAt": "2026-12-31T20:01:19.913Z"
+      "publishedAt": "2026-12-31T20:01:19.913Z",
+      "combinedCorrectionHash": "c943ca33837a845854f52b418c993b3fcbdb25ae606d8704f2e566aa6aae0281",
+      "combinedBaseText": "⚠️ <b>Коригування графіка на 22:30</b>\n🔔 До планового часу: 15 хв\n📆 Четвер, 31.12.2026\n\n🔴 <b>За графіком вимикаємо світло:</b>\n🪫 Підгрупа 3.1\n🪫 Підгрупа 3.2\n🪫 Підгрупа 4.1\n🪫 Підгрупа 4.2\n\n🌑 <b>Залишаються без світла:</b>\n⚫️ Підгрупа 1.1\n⚫️ Підгрупа 1.2\n⚫️ Підгрупа 2.1\n⚫️ Підгрупа 2.2\n⚫️ Підгрупа 5.1\n⚫️ Підгрупа 5.2\n⚫️ Підгрупа 6.1\n⚫️ Підгрупа 6.2\n\n🔄 Змінено підгрупи: 4.2",
+      "editedAt": "2026-12-31T20:15:51.578Z"
     }
   },
   "cleanedDuplicatePosts": [
@@ -1547,6 +1550,10 @@
         ],
         [
           810,
+          1320
+        ],
+        [
+          1350,
           1380
         ]
       ],
@@ -1685,7 +1692,7 @@
         ],
         [
           660,
-          1110
+          1080
         ],
         [
           1290,
@@ -1695,15 +1702,11 @@
       "4.1": [
         [
           30,
-          420
+          270
         ],
         [
           630,
-          900
-        ],
-        [
-          1050,
-          1080
+          1110
         ],
         [
           1260,
@@ -1713,15 +1716,11 @@
       "4.2": [
         [
           30,
-          270
-        ],
-        [
-          420,
           450
         ],
         [
           630,
-          1050
+          900
         ],
         [
           1260,
@@ -1993,9 +1992,15 @@
       "updatedAt": "2026-12-31T19:15:53.674Z"
     },
     "2027-01-01@270": {
-      "messageId": 2801,
-      "hash": "7a4c943540a8f56d29f99cccb5b9b4f78036fa40fa05da25335bba59dc72307e",
-      "updatedAt": "2026-12-31T19:15:56.817Z"
+      "messageId": 2805,
+      "hash": "1971116a7332b45fbb860b2ea3033768c06efb1088d7848bfc3d45d78223e782",
+      "updatedAt": "2026-12-31T20:15:54.413Z"
+    },
+    "2026-12-31@1350": {
+      "messageId": 2802,
+      "hash": "c943ca33837a845854f52b418c993b3fcbdb25ae606d8704f2e566aa6aae0281",
+      "combined": true,
+      "updatedAt": "2026-12-31T20:15:51.579Z"
     }
   },
   "announcements": {
@@ -3304,6 +3309,10 @@
         ],
         [
           810,
+          1320
+        ],
+        [
+          1350,
           1380
         ]
       ],
@@ -3442,7 +3451,7 @@
         ],
         [
           660,
-          1110
+          1080
         ],
         [
           1290,
@@ -3452,15 +3461,11 @@
       "4.1": [
         [
           30,
-          420
+          270
         ],
         [
           630,
-          900
-        ],
-        [
-          1050,
-          1080
+          1110
         ],
         [
           1260,
@@ -3470,15 +3475,11 @@
       "4.2": [
         [
           30,
-          270
-        ],
-        [
-          420,
           450
         ],
         [
           630,
-          1050
+          900
         ],
         [
           1260,
@@ -3569,22 +3570,22 @@
       "revision": 0
     },
     "2026-12-31": {
-      "hash": "dac75b208624554e4b5c1a755b1a901a99ad9c53e8a17fd0a3b736119e58f26c",
-      "revision": 3
+      "hash": "191887ac5b4e8d4bf9ded243a1f3f803eab99f3d37dda8c212ee7b197534b41b",
+      "revision": 4
     },
     "2027-01-01": {
-      "hash": "eb0d7d08406a44114ef2f46ab54757152bb4419da022a711616133496bb49f6c",
-      "revision": 1
+      "hash": "3bf619068453a247797de05f3faddb1ee9c913337ea81dde0fdf15129ed4c3a9",
+      "revision": 2
     }
   },
   "pinnedGraphic": {
     "messageId": 31,
     "date": "2026-12-31",
-    "hash": "13126699cc773a4ce1862308c36587d16f78d16063bfc9bb577f464b50bb6a40",
+    "hash": "fdbcdc60d41e52ad8d3b2e47d72a5745751501307573b83ce94845b22c196612",
     "formatVersion": 1,
     "pinned": true,
     "publishedAt": "2026-10-16T22:38:16.079Z",
     "pinnedAt": "2026-10-16T22:38:16.257Z",
-    "editedAt": "2026-12-31T19:15:50.863Z"
+    "editedAt": "2026-12-31T20:15:48.480Z"
   }
 }
