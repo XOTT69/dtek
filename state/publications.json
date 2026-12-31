@@ -120,13 +120,13 @@
       "publishedAt": "2026-12-30T21:20:53.954Z"
     },
     "2026-12-31/сьогодні/all": {
-      "hash": "f33abc1110dc3cba68f62e904a13537d13b22ed12dab88ed0f6cd0b0142dbe40",
-      "messageId": 2808,
-      "revision": 6,
+      "hash": "a0db846a091729a860c81aa503c434fda8b1a6eb8f1b69b637461d18f696ac10",
+      "messageId": 2813,
+      "revision": 7,
       "formatVersion": 7,
       "headingState": "updated",
       "emergencyContextKey": "{\"active\":false,\"kind\":\"\",\"districts\":[]}",
-      "publishedAt": "2026-12-31T20:55:38.893Z"
+      "publishedAt": "2026-12-31T21:50:50.232Z"
     },
     "2027-01-01/завтра/all": {
       "hash": "d37fd47f53fcbeb3752285b781b062934e01d3360670e83cfbfb4b3ab2d7e780",
@@ -1570,7 +1570,7 @@
         ],
         [
           930,
-          1440
+          1410
         ]
       ],
       "5.2": [
@@ -2013,6 +2013,11 @@
       "messageId": 2811,
       "hash": "cad500b08e6319d4a91689fb347efecbd10a65453f456159ee37b7465c47cc9b",
       "updatedAt": "2026-12-31T20:55:43.279Z"
+    },
+    "2026-12-31@1410": {
+      "messageId": 2814,
+      "hash": "6ff6c208330beefbb2cef79c7469d3f6d43b43a0dc5ef30a9ff14d75af8c0ee8",
+      "updatedAt": "2026-12-31T21:50:51.619Z"
     }
   },
   "announcements": {
@@ -3323,7 +3328,7 @@
         ],
         [
           930,
-          1440
+          1410
         ]
       ],
       "5.2": [
@@ -3566,8 +3571,8 @@
       "revision": 0
     },
     "2026-12-31": {
-      "hash": "2ca74fba9bffbfad877d28bfbdbf7d5f281a31e8e8292923a9b51ccfe40f1698",
-      "revision": 6
+      "hash": "41fdddca5daf8ff202d7afb6459c4aee46bbc8f1ae730baa31415b735c1aa8cc",
+      "revision": 7
     },
     "2027-01-01": {
       "hash": "b82b828afe68afb767f3479ed373a6c32c9c5d8bde7862d9be86dbac69020d2a",
@@ -3577,11 +3582,11 @@
   "pinnedGraphic": {
     "messageId": 31,
     "date": "2026-12-31",
-    "hash": "4677aa877e63e68ee963a506bd16de345aa687fd44f87bc9101a49d76fce8ad7",
+    "hash": "85aca94834580d94f597d6d68d39c9c8f460e84c9a2b1a6236dd2acf6005f847",
     "formatVersion": 1,
     "pinned": true,
     "publishedAt": "2026-10-16T22:38:16.079Z",
     "pinnedAt": "2026-10-16T22:38:16.257Z",
-    "editedAt": "2026-12-31T20:55:37.363Z"
+    "editedAt": "2026-12-31T21:50:48.833Z"
   }
 }
