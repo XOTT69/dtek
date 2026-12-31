@@ -331,6 +331,13 @@
       "publishedAt": "2026-12-31T18:31:19.787Z",
       "correctedHash": "54f415fb35181930a0432cb70ea43f8014d68c934c1686c5f4f0d12197766445",
       "editedAt": "2026-12-31T18:40:53.112Z"
+    },
+    "2026-12-31@21:30#pre30": {
+      "messageId": 2798,
+      "leadMinutes": 29,
+      "formatVersion": 5,
+      "emergencyContextKey": "{\"active\":false,\"kind\":\"\",\"districts\":[]}",
+      "publishedAt": "2026-12-31T19:01:18.551Z"
     }
   },
   "cleanedDuplicatePosts": [
