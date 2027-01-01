@@ -226,6 +226,13 @@
       "formatVersion": 5,
       "emergencyContextKey": "{\"active\":false,\"kind\":\"\",\"districts\":[]}",
       "publishedAt": "2027-01-01T20:01:13.357Z"
+    },
+    "2027-01-02@00:00#pre30": {
+      "messageId": 2822,
+      "leadMinutes": 29,
+      "formatVersion": 5,
+      "emergencyContextKey": "{\"active\":false,\"kind\":\"\",\"districts\":[]}",
+      "publishedAt": "2027-01-01T21:31:23.845Z"
     }
   },
   "cleanedDuplicatePosts": [
