@@ -1641,18 +1641,18 @@
   },
   "emergency": {
     "status": {
-      "active": false,
+      "active": true,
       "kind": "екстрені",
       "scope": "oblast-unspecified",
       "districts": [],
-      "sourceUrl": "https://t.me/dtek_ua/5021"
+      "sourceUrl": "https://t.me/dtek_ua/5030"
     },
-    "lastId": 5021,
-    "lastSignature": "e9f439a8ddcf6e13f15849487659045a88d86fa27851485fc81dc0f027a71d71",
-    "lastSourceUrl": "https://t.me/dtek_ua/5021",
-    "lastObservedAt": "2026-12-30T22:31:13.991Z",
-    "lastSourcePublishedAt": "2026-12-30T22:25:53.000Z",
-    "messageId": 2791,
+    "lastId": 5030,
+    "lastSignature": "1964876e888bcf0c131baa6fd08555bac44edaab9bd7c5dd88ce06154df3525e",
+    "lastSourceUrl": "https://t.me/dtek_ua/5030",
+    "lastObservedAt": "2027-01-02T11:15:46.634Z",
+    "lastSourcePublishedAt": "2027-01-02T11:10:13.000Z",
+    "messageId": 2824,
     "formatVersion": 2
   },
   "corrections": {
